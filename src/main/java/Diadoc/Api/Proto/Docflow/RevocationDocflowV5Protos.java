@@ -105,6 +105,21 @@ public final class RevocationDocflowV5Protos {
      */
     com.google.protobuf.ByteString
         getPlainTextBytes();
+
+    /**
+     * <code>optional .Diadoc.Api.Proto.Documents.DocumentParticipantV2 Participant = 6;</code>
+     * @return Whether the participant field is set.
+     */
+    boolean hasParticipant();
+    /**
+     * <code>optional .Diadoc.Api.Proto.Documents.DocumentParticipantV2 Participant = 6;</code>
+     * @return The participant.
+     */
+    Diadoc.Api.Proto.Documents.DocumentParticipantV2Protos.DocumentParticipantV2 getParticipant();
+    /**
+     * <code>optional .Diadoc.Api.Proto.Documents.DocumentParticipantV2 Participant = 6;</code>
+     */
+    Diadoc.Api.Proto.Documents.DocumentParticipantV2Protos.DocumentParticipantV2OrBuilder getParticipantOrBuilder();
   }
   /**
    * Protobuf type {@code Diadoc.Api.Proto.Docflow.RevocationRequestDocflowV5}
@@ -298,6 +313,32 @@ public final class RevocationDocflowV5Protos {
       }
     }
 
+    public static final int PARTICIPANT_FIELD_NUMBER = 6;
+    private Diadoc.Api.Proto.Documents.DocumentParticipantV2Protos.DocumentParticipantV2 participant_;
+    /**
+     * <code>optional .Diadoc.Api.Proto.Documents.DocumentParticipantV2 Participant = 6;</code>
+     * @return Whether the participant field is set.
+     */
+    @java.lang.Override
+    public boolean hasParticipant() {
+      return ((bitField0_ & 0x00000020) != 0);
+    }
+    /**
+     * <code>optional .Diadoc.Api.Proto.Documents.DocumentParticipantV2 Participant = 6;</code>
+     * @return The participant.
+     */
+    @java.lang.Override
+    public Diadoc.Api.Proto.Documents.DocumentParticipantV2Protos.DocumentParticipantV2 getParticipant() {
+      return participant_ == null ? Diadoc.Api.Proto.Documents.DocumentParticipantV2Protos.DocumentParticipantV2.getDefaultInstance() : participant_;
+    }
+    /**
+     * <code>optional .Diadoc.Api.Proto.Documents.DocumentParticipantV2 Participant = 6;</code>
+     */
+    @java.lang.Override
+    public Diadoc.Api.Proto.Documents.DocumentParticipantV2Protos.DocumentParticipantV2OrBuilder getParticipantOrBuilder() {
+      return participant_ == null ? Diadoc.Api.Proto.Documents.DocumentParticipantV2Protos.DocumentParticipantV2.getDefaultInstance() : participant_;
+    }
+
     private byte memoizedIsInitialized = -1;
     @java.lang.Override
     public final boolean isInitialized() {
@@ -331,6 +372,12 @@ public final class RevocationDocflowV5Protos {
           return false;
         }
       }
+      if (hasParticipant()) {
+        if (!getParticipant().isInitialized()) {
+          memoizedIsInitialized = 0;
+          return false;
+        }
+      }
       memoizedIsInitialized = 1;
       return true;
     }
@@ -352,6 +399,9 @@ public final class RevocationDocflowV5Protos {
       }
       if (((bitField0_ & 0x00000010) != 0)) {
         com.google.protobuf.GeneratedMessage.writeString(output, 5, plainText_);
+      }
+      if (((bitField0_ & 0x00000020) != 0)) {
+        output.writeMessage(6, getParticipant());
       }
       getUnknownFields().writeTo(output);
     }
@@ -380,6 +430,10 @@ public final class RevocationDocflowV5Protos {
       }
       if (((bitField0_ & 0x00000010) != 0)) {
         size += com.google.protobuf.GeneratedMessage.computeStringSize(5, plainText_);
+      }
+      if (((bitField0_ & 0x00000020) != 0)) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeMessageSize(6, getParticipant());
       }
       size += getUnknownFields().getSerializedSize();
       memoizedSize = size;
@@ -421,6 +475,11 @@ public final class RevocationDocflowV5Protos {
         if (!getPlainText()
             .equals(other.getPlainText())) return false;
       }
+      if (hasParticipant() != other.hasParticipant()) return false;
+      if (hasParticipant()) {
+        if (!getParticipant()
+            .equals(other.getParticipant())) return false;
+      }
       if (!getUnknownFields().equals(other.getUnknownFields())) return false;
       return true;
     }
@@ -451,6 +510,10 @@ public final class RevocationDocflowV5Protos {
       if (hasPlainText()) {
         hash = (37 * hash) + PLAINTEXT_FIELD_NUMBER;
         hash = (53 * hash) + getPlainText().hashCode();
+      }
+      if (hasParticipant()) {
+        hash = (37 * hash) + PARTICIPANT_FIELD_NUMBER;
+        hash = (53 * hash) + getParticipant().hashCode();
       }
       hash = (29 * hash) + getUnknownFields().hashCode();
       memoizedHashCode = hash;
@@ -586,6 +649,7 @@ public final class RevocationDocflowV5Protos {
           getSentAtFieldBuilder();
           getDeliveredAtFieldBuilder();
           getRoamingNotificationFieldBuilder();
+          getParticipantFieldBuilder();
         }
       }
       @java.lang.Override
@@ -613,6 +677,11 @@ public final class RevocationDocflowV5Protos {
           roamingNotificationBuilder_ = null;
         }
         plainText_ = "";
+        participant_ = null;
+        if (participantBuilder_ != null) {
+          participantBuilder_.dispose();
+          participantBuilder_ = null;
+        }
         return this;
       }
 
@@ -675,6 +744,12 @@ public final class RevocationDocflowV5Protos {
           result.plainText_ = plainText_;
           to_bitField0_ |= 0x00000010;
         }
+        if (((from_bitField0_ & 0x00000020) != 0)) {
+          result.participant_ = participantBuilder_ == null
+              ? participant_
+              : participantBuilder_.build();
+          to_bitField0_ |= 0x00000020;
+        }
         result.bitField0_ |= to_bitField0_;
       }
 
@@ -707,6 +782,9 @@ public final class RevocationDocflowV5Protos {
           bitField0_ |= 0x00000010;
           onChanged();
         }
+        if (other.hasParticipant()) {
+          mergeParticipant(other.getParticipant());
+        }
         this.mergeUnknownFields(other.getUnknownFields());
         onChanged();
         return this;
@@ -732,6 +810,11 @@ public final class RevocationDocflowV5Protos {
         }
         if (hasRoamingNotification()) {
           if (!getRoamingNotification().isInitialized()) {
+            return false;
+          }
+        }
+        if (hasParticipant()) {
+          if (!getParticipant().isInitialized()) {
             return false;
           }
         }
@@ -787,6 +870,13 @@ public final class RevocationDocflowV5Protos {
                 bitField0_ |= 0x00000010;
                 break;
               } // case 42
+              case 50: {
+                input.readMessage(
+                    getParticipantFieldBuilder().getBuilder(),
+                    extensionRegistry);
+                bitField0_ |= 0x00000020;
+                break;
+              } // case 50
               default: {
                 if (!super.parseUnknownField(input, extensionRegistry, tag)) {
                   done = true; // was an endgroup tag
@@ -1366,6 +1456,127 @@ public final class RevocationDocflowV5Protos {
         bitField0_ |= 0x00000010;
         onChanged();
         return this;
+      }
+
+      private Diadoc.Api.Proto.Documents.DocumentParticipantV2Protos.DocumentParticipantV2 participant_;
+      private com.google.protobuf.SingleFieldBuilder<
+          Diadoc.Api.Proto.Documents.DocumentParticipantV2Protos.DocumentParticipantV2, Diadoc.Api.Proto.Documents.DocumentParticipantV2Protos.DocumentParticipantV2.Builder, Diadoc.Api.Proto.Documents.DocumentParticipantV2Protos.DocumentParticipantV2OrBuilder> participantBuilder_;
+      /**
+       * <code>optional .Diadoc.Api.Proto.Documents.DocumentParticipantV2 Participant = 6;</code>
+       * @return Whether the participant field is set.
+       */
+      public boolean hasParticipant() {
+        return ((bitField0_ & 0x00000020) != 0);
+      }
+      /**
+       * <code>optional .Diadoc.Api.Proto.Documents.DocumentParticipantV2 Participant = 6;</code>
+       * @return The participant.
+       */
+      public Diadoc.Api.Proto.Documents.DocumentParticipantV2Protos.DocumentParticipantV2 getParticipant() {
+        if (participantBuilder_ == null) {
+          return participant_ == null ? Diadoc.Api.Proto.Documents.DocumentParticipantV2Protos.DocumentParticipantV2.getDefaultInstance() : participant_;
+        } else {
+          return participantBuilder_.getMessage();
+        }
+      }
+      /**
+       * <code>optional .Diadoc.Api.Proto.Documents.DocumentParticipantV2 Participant = 6;</code>
+       */
+      public Builder setParticipant(Diadoc.Api.Proto.Documents.DocumentParticipantV2Protos.DocumentParticipantV2 value) {
+        if (participantBuilder_ == null) {
+          if (value == null) {
+            throw new NullPointerException();
+          }
+          participant_ = value;
+        } else {
+          participantBuilder_.setMessage(value);
+        }
+        bitField0_ |= 0x00000020;
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>optional .Diadoc.Api.Proto.Documents.DocumentParticipantV2 Participant = 6;</code>
+       */
+      public Builder setParticipant(
+          Diadoc.Api.Proto.Documents.DocumentParticipantV2Protos.DocumentParticipantV2.Builder builderForValue) {
+        if (participantBuilder_ == null) {
+          participant_ = builderForValue.build();
+        } else {
+          participantBuilder_.setMessage(builderForValue.build());
+        }
+        bitField0_ |= 0x00000020;
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>optional .Diadoc.Api.Proto.Documents.DocumentParticipantV2 Participant = 6;</code>
+       */
+      public Builder mergeParticipant(Diadoc.Api.Proto.Documents.DocumentParticipantV2Protos.DocumentParticipantV2 value) {
+        if (participantBuilder_ == null) {
+          if (((bitField0_ & 0x00000020) != 0) &&
+            participant_ != null &&
+            participant_ != Diadoc.Api.Proto.Documents.DocumentParticipantV2Protos.DocumentParticipantV2.getDefaultInstance()) {
+            getParticipantBuilder().mergeFrom(value);
+          } else {
+            participant_ = value;
+          }
+        } else {
+          participantBuilder_.mergeFrom(value);
+        }
+        if (participant_ != null) {
+          bitField0_ |= 0x00000020;
+          onChanged();
+        }
+        return this;
+      }
+      /**
+       * <code>optional .Diadoc.Api.Proto.Documents.DocumentParticipantV2 Participant = 6;</code>
+       */
+      public Builder clearParticipant() {
+        bitField0_ = (bitField0_ & ~0x00000020);
+        participant_ = null;
+        if (participantBuilder_ != null) {
+          participantBuilder_.dispose();
+          participantBuilder_ = null;
+        }
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>optional .Diadoc.Api.Proto.Documents.DocumentParticipantV2 Participant = 6;</code>
+       */
+      public Diadoc.Api.Proto.Documents.DocumentParticipantV2Protos.DocumentParticipantV2.Builder getParticipantBuilder() {
+        bitField0_ |= 0x00000020;
+        onChanged();
+        return getParticipantFieldBuilder().getBuilder();
+      }
+      /**
+       * <code>optional .Diadoc.Api.Proto.Documents.DocumentParticipantV2 Participant = 6;</code>
+       */
+      public Diadoc.Api.Proto.Documents.DocumentParticipantV2Protos.DocumentParticipantV2OrBuilder getParticipantOrBuilder() {
+        if (participantBuilder_ != null) {
+          return participantBuilder_.getMessageOrBuilder();
+        } else {
+          return participant_ == null ?
+              Diadoc.Api.Proto.Documents.DocumentParticipantV2Protos.DocumentParticipantV2.getDefaultInstance() : participant_;
+        }
+      }
+      /**
+       * <code>optional .Diadoc.Api.Proto.Documents.DocumentParticipantV2 Participant = 6;</code>
+       */
+      private com.google.protobuf.SingleFieldBuilder<
+          Diadoc.Api.Proto.Documents.DocumentParticipantV2Protos.DocumentParticipantV2, Diadoc.Api.Proto.Documents.DocumentParticipantV2Protos.DocumentParticipantV2.Builder, Diadoc.Api.Proto.Documents.DocumentParticipantV2Protos.DocumentParticipantV2OrBuilder> 
+          getParticipantFieldBuilder() {
+        if (participantBuilder_ == null) {
+          participantBuilder_ = new com.google.protobuf.SingleFieldBuilder<
+              Diadoc.Api.Proto.Documents.DocumentParticipantV2Protos.DocumentParticipantV2, Diadoc.Api.Proto.Documents.DocumentParticipantV2Protos.DocumentParticipantV2.Builder, Diadoc.Api.Proto.Documents.DocumentParticipantV2Protos.DocumentParticipantV2OrBuilder>(
+                  getParticipant(),
+                  getParentForChildren(),
+                  isClean());
+          participant_ = null;
+        }
+        return participantBuilder_;
       }
 
       // @@protoc_insertion_point(builder_scope:Diadoc.Api.Proto.Docflow.RevocationRequestDocflowV5)
@@ -2650,6 +2861,30 @@ public final class RevocationDocflowV5Protos {
      */
     Diadoc.Api.Proto.Docflow.OuterDocflowV5Protos.OuterDocflowV5OrBuilder getOuterDocflowsOrBuilder(
         int index);
+
+    /**
+     * <code>repeated .Diadoc.Api.Proto.Docflow.RevocationRequestDocflowV5 RevocationRequests = 8;</code>
+     */
+    java.util.List<Diadoc.Api.Proto.Docflow.RevocationDocflowV5Protos.RevocationRequestDocflowV5> 
+        getRevocationRequestsList();
+    /**
+     * <code>repeated .Diadoc.Api.Proto.Docflow.RevocationRequestDocflowV5 RevocationRequests = 8;</code>
+     */
+    Diadoc.Api.Proto.Docflow.RevocationDocflowV5Protos.RevocationRequestDocflowV5 getRevocationRequests(int index);
+    /**
+     * <code>repeated .Diadoc.Api.Proto.Docflow.RevocationRequestDocflowV5 RevocationRequests = 8;</code>
+     */
+    int getRevocationRequestsCount();
+    /**
+     * <code>repeated .Diadoc.Api.Proto.Docflow.RevocationRequestDocflowV5 RevocationRequests = 8;</code>
+     */
+    java.util.List<? extends Diadoc.Api.Proto.Docflow.RevocationDocflowV5Protos.RevocationRequestDocflowV5OrBuilder> 
+        getRevocationRequestsOrBuilderList();
+    /**
+     * <code>repeated .Diadoc.Api.Proto.Docflow.RevocationRequestDocflowV5 RevocationRequests = 8;</code>
+     */
+    Diadoc.Api.Proto.Docflow.RevocationDocflowV5Protos.RevocationRequestDocflowV5OrBuilder getRevocationRequestsOrBuilder(
+        int index);
   }
   /**
    * Protobuf type {@code Diadoc.Api.Proto.Docflow.RevocationDocflowV5}
@@ -2676,6 +2911,7 @@ public final class RevocationDocflowV5Protos {
       revocationResponse_ = java.util.Collections.emptyList();
       revocationStatus_ = 0;
       outerDocflows_ = java.util.Collections.emptyList();
+      revocationRequests_ = java.util.Collections.emptyList();
     }
 
     public static final com.google.protobuf.Descriptors.Descriptor
@@ -2889,6 +3125,47 @@ public final class RevocationDocflowV5Protos {
       return outerDocflows_.get(index);
     }
 
+    public static final int REVOCATIONREQUESTS_FIELD_NUMBER = 8;
+    @SuppressWarnings("serial")
+    private java.util.List<Diadoc.Api.Proto.Docflow.RevocationDocflowV5Protos.RevocationRequestDocflowV5> revocationRequests_;
+    /**
+     * <code>repeated .Diadoc.Api.Proto.Docflow.RevocationRequestDocflowV5 RevocationRequests = 8;</code>
+     */
+    @java.lang.Override
+    public java.util.List<Diadoc.Api.Proto.Docflow.RevocationDocflowV5Protos.RevocationRequestDocflowV5> getRevocationRequestsList() {
+      return revocationRequests_;
+    }
+    /**
+     * <code>repeated .Diadoc.Api.Proto.Docflow.RevocationRequestDocflowV5 RevocationRequests = 8;</code>
+     */
+    @java.lang.Override
+    public java.util.List<? extends Diadoc.Api.Proto.Docflow.RevocationDocflowV5Protos.RevocationRequestDocflowV5OrBuilder> 
+        getRevocationRequestsOrBuilderList() {
+      return revocationRequests_;
+    }
+    /**
+     * <code>repeated .Diadoc.Api.Proto.Docflow.RevocationRequestDocflowV5 RevocationRequests = 8;</code>
+     */
+    @java.lang.Override
+    public int getRevocationRequestsCount() {
+      return revocationRequests_.size();
+    }
+    /**
+     * <code>repeated .Diadoc.Api.Proto.Docflow.RevocationRequestDocflowV5 RevocationRequests = 8;</code>
+     */
+    @java.lang.Override
+    public Diadoc.Api.Proto.Docflow.RevocationDocflowV5Protos.RevocationRequestDocflowV5 getRevocationRequests(int index) {
+      return revocationRequests_.get(index);
+    }
+    /**
+     * <code>repeated .Diadoc.Api.Proto.Docflow.RevocationRequestDocflowV5 RevocationRequests = 8;</code>
+     */
+    @java.lang.Override
+    public Diadoc.Api.Proto.Docflow.RevocationDocflowV5Protos.RevocationRequestDocflowV5OrBuilder getRevocationRequestsOrBuilder(
+        int index) {
+      return revocationRequests_.get(index);
+    }
+
     private byte memoizedIsInitialized = -1;
     @java.lang.Override
     public final boolean isInitialized() {
@@ -2938,6 +3215,12 @@ public final class RevocationDocflowV5Protos {
           return false;
         }
       }
+      for (int i = 0; i < getRevocationRequestsCount(); i++) {
+        if (!getRevocationRequests(i).isInitialized()) {
+          memoizedIsInitialized = 0;
+          return false;
+        }
+      }
       memoizedIsInitialized = 1;
       return true;
     }
@@ -2965,6 +3248,9 @@ public final class RevocationDocflowV5Protos {
       }
       for (int i = 0; i < outerDocflows_.size(); i++) {
         output.writeMessage(7, outerDocflows_.get(i));
+      }
+      for (int i = 0; i < revocationRequests_.size(); i++) {
+        output.writeMessage(8, revocationRequests_.get(i));
       }
       getUnknownFields().writeTo(output);
     }
@@ -3002,6 +3288,10 @@ public final class RevocationDocflowV5Protos {
       for (int i = 0; i < outerDocflows_.size(); i++) {
         size += com.google.protobuf.CodedOutputStream
           .computeMessageSize(7, outerDocflows_.get(i));
+      }
+      for (int i = 0; i < revocationRequests_.size(); i++) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeMessageSize(8, revocationRequests_.get(i));
       }
       size += getUnknownFields().getSerializedSize();
       memoizedSize = size;
@@ -3046,6 +3336,8 @@ public final class RevocationDocflowV5Protos {
       }
       if (!getOuterDocflowsList()
           .equals(other.getOuterDocflowsList())) return false;
+      if (!getRevocationRequestsList()
+          .equals(other.getRevocationRequestsList())) return false;
       if (!getUnknownFields().equals(other.getUnknownFields())) return false;
       return true;
     }
@@ -3085,6 +3377,10 @@ public final class RevocationDocflowV5Protos {
       if (getOuterDocflowsCount() > 0) {
         hash = (37 * hash) + OUTERDOCFLOWS_FIELD_NUMBER;
         hash = (53 * hash) + getOuterDocflowsList().hashCode();
+      }
+      if (getRevocationRequestsCount() > 0) {
+        hash = (37 * hash) + REVOCATIONREQUESTS_FIELD_NUMBER;
+        hash = (53 * hash) + getRevocationRequestsList().hashCode();
       }
       hash = (29 * hash) + getUnknownFields().hashCode();
       memoizedHashCode = hash;
@@ -3221,6 +3517,7 @@ public final class RevocationDocflowV5Protos {
           getInitiatorFieldBuilder();
           getResolutionFieldBuilder();
           getOuterDocflowsFieldBuilder();
+          getRevocationRequestsFieldBuilder();
         }
       }
       @java.lang.Override
@@ -3258,6 +3555,13 @@ public final class RevocationDocflowV5Protos {
           outerDocflowsBuilder_.clear();
         }
         bitField0_ = (bitField0_ & ~0x00000040);
+        if (revocationRequestsBuilder_ == null) {
+          revocationRequests_ = java.util.Collections.emptyList();
+        } else {
+          revocationRequests_ = null;
+          revocationRequestsBuilder_.clear();
+        }
+        bitField0_ = (bitField0_ & ~0x00000080);
         return this;
       }
 
@@ -3308,6 +3612,15 @@ public final class RevocationDocflowV5Protos {
           result.outerDocflows_ = outerDocflows_;
         } else {
           result.outerDocflows_ = outerDocflowsBuilder_.build();
+        }
+        if (revocationRequestsBuilder_ == null) {
+          if (((bitField0_ & 0x00000080) != 0)) {
+            revocationRequests_ = java.util.Collections.unmodifiableList(revocationRequests_);
+            bitField0_ = (bitField0_ & ~0x00000080);
+          }
+          result.revocationRequests_ = revocationRequests_;
+        } else {
+          result.revocationRequests_ = revocationRequestsBuilder_.build();
         }
       }
 
@@ -3422,6 +3735,32 @@ public final class RevocationDocflowV5Protos {
             }
           }
         }
+        if (revocationRequestsBuilder_ == null) {
+          if (!other.revocationRequests_.isEmpty()) {
+            if (revocationRequests_.isEmpty()) {
+              revocationRequests_ = other.revocationRequests_;
+              bitField0_ = (bitField0_ & ~0x00000080);
+            } else {
+              ensureRevocationRequestsIsMutable();
+              revocationRequests_.addAll(other.revocationRequests_);
+            }
+            onChanged();
+          }
+        } else {
+          if (!other.revocationRequests_.isEmpty()) {
+            if (revocationRequestsBuilder_.isEmpty()) {
+              revocationRequestsBuilder_.dispose();
+              revocationRequestsBuilder_ = null;
+              revocationRequests_ = other.revocationRequests_;
+              bitField0_ = (bitField0_ & ~0x00000080);
+              revocationRequestsBuilder_ = 
+                com.google.protobuf.GeneratedMessage.alwaysUseFieldBuilders ?
+                   getRevocationRequestsFieldBuilder() : null;
+            } else {
+              revocationRequestsBuilder_.addAllMessages(other.revocationRequests_);
+            }
+          }
+        }
         this.mergeUnknownFields(other.getUnknownFields());
         onChanged();
         return this;
@@ -3459,6 +3798,11 @@ public final class RevocationDocflowV5Protos {
         }
         for (int i = 0; i < getOuterDocflowsCount(); i++) {
           if (!getOuterDocflows(i).isInitialized()) {
+            return false;
+          }
+        }
+        for (int i = 0; i < getRevocationRequestsCount(); i++) {
+          if (!getRevocationRequests(i).isInitialized()) {
             return false;
           }
         }
@@ -3545,6 +3889,19 @@ public final class RevocationDocflowV5Protos {
                 }
                 break;
               } // case 58
+              case 66: {
+                Diadoc.Api.Proto.Docflow.RevocationDocflowV5Protos.RevocationRequestDocflowV5 m =
+                    input.readMessage(
+                        Diadoc.Api.Proto.Docflow.RevocationDocflowV5Protos.RevocationRequestDocflowV5.parser(),
+                        extensionRegistry);
+                if (revocationRequestsBuilder_ == null) {
+                  ensureRevocationRequestsIsMutable();
+                  revocationRequests_.add(m);
+                } else {
+                  revocationRequestsBuilder_.addMessage(m);
+                }
+                break;
+              } // case 66
               default: {
                 if (!super.parseUnknownField(input, extensionRegistry, tag)) {
                   done = true; // was an endgroup tag
@@ -4487,6 +4844,246 @@ public final class RevocationDocflowV5Protos {
         return outerDocflowsBuilder_;
       }
 
+      private java.util.List<Diadoc.Api.Proto.Docflow.RevocationDocflowV5Protos.RevocationRequestDocflowV5> revocationRequests_ =
+        java.util.Collections.emptyList();
+      private void ensureRevocationRequestsIsMutable() {
+        if (!((bitField0_ & 0x00000080) != 0)) {
+          revocationRequests_ = new java.util.ArrayList<Diadoc.Api.Proto.Docflow.RevocationDocflowV5Protos.RevocationRequestDocflowV5>(revocationRequests_);
+          bitField0_ |= 0x00000080;
+         }
+      }
+
+      private com.google.protobuf.RepeatedFieldBuilder<
+          Diadoc.Api.Proto.Docflow.RevocationDocflowV5Protos.RevocationRequestDocflowV5, Diadoc.Api.Proto.Docflow.RevocationDocflowV5Protos.RevocationRequestDocflowV5.Builder, Diadoc.Api.Proto.Docflow.RevocationDocflowV5Protos.RevocationRequestDocflowV5OrBuilder> revocationRequestsBuilder_;
+
+      /**
+       * <code>repeated .Diadoc.Api.Proto.Docflow.RevocationRequestDocflowV5 RevocationRequests = 8;</code>
+       */
+      public java.util.List<Diadoc.Api.Proto.Docflow.RevocationDocflowV5Protos.RevocationRequestDocflowV5> getRevocationRequestsList() {
+        if (revocationRequestsBuilder_ == null) {
+          return java.util.Collections.unmodifiableList(revocationRequests_);
+        } else {
+          return revocationRequestsBuilder_.getMessageList();
+        }
+      }
+      /**
+       * <code>repeated .Diadoc.Api.Proto.Docflow.RevocationRequestDocflowV5 RevocationRequests = 8;</code>
+       */
+      public int getRevocationRequestsCount() {
+        if (revocationRequestsBuilder_ == null) {
+          return revocationRequests_.size();
+        } else {
+          return revocationRequestsBuilder_.getCount();
+        }
+      }
+      /**
+       * <code>repeated .Diadoc.Api.Proto.Docflow.RevocationRequestDocflowV5 RevocationRequests = 8;</code>
+       */
+      public Diadoc.Api.Proto.Docflow.RevocationDocflowV5Protos.RevocationRequestDocflowV5 getRevocationRequests(int index) {
+        if (revocationRequestsBuilder_ == null) {
+          return revocationRequests_.get(index);
+        } else {
+          return revocationRequestsBuilder_.getMessage(index);
+        }
+      }
+      /**
+       * <code>repeated .Diadoc.Api.Proto.Docflow.RevocationRequestDocflowV5 RevocationRequests = 8;</code>
+       */
+      public Builder setRevocationRequests(
+          int index, Diadoc.Api.Proto.Docflow.RevocationDocflowV5Protos.RevocationRequestDocflowV5 value) {
+        if (revocationRequestsBuilder_ == null) {
+          if (value == null) {
+            throw new NullPointerException();
+          }
+          ensureRevocationRequestsIsMutable();
+          revocationRequests_.set(index, value);
+          onChanged();
+        } else {
+          revocationRequestsBuilder_.setMessage(index, value);
+        }
+        return this;
+      }
+      /**
+       * <code>repeated .Diadoc.Api.Proto.Docflow.RevocationRequestDocflowV5 RevocationRequests = 8;</code>
+       */
+      public Builder setRevocationRequests(
+          int index, Diadoc.Api.Proto.Docflow.RevocationDocflowV5Protos.RevocationRequestDocflowV5.Builder builderForValue) {
+        if (revocationRequestsBuilder_ == null) {
+          ensureRevocationRequestsIsMutable();
+          revocationRequests_.set(index, builderForValue.build());
+          onChanged();
+        } else {
+          revocationRequestsBuilder_.setMessage(index, builderForValue.build());
+        }
+        return this;
+      }
+      /**
+       * <code>repeated .Diadoc.Api.Proto.Docflow.RevocationRequestDocflowV5 RevocationRequests = 8;</code>
+       */
+      public Builder addRevocationRequests(Diadoc.Api.Proto.Docflow.RevocationDocflowV5Protos.RevocationRequestDocflowV5 value) {
+        if (revocationRequestsBuilder_ == null) {
+          if (value == null) {
+            throw new NullPointerException();
+          }
+          ensureRevocationRequestsIsMutable();
+          revocationRequests_.add(value);
+          onChanged();
+        } else {
+          revocationRequestsBuilder_.addMessage(value);
+        }
+        return this;
+      }
+      /**
+       * <code>repeated .Diadoc.Api.Proto.Docflow.RevocationRequestDocflowV5 RevocationRequests = 8;</code>
+       */
+      public Builder addRevocationRequests(
+          int index, Diadoc.Api.Proto.Docflow.RevocationDocflowV5Protos.RevocationRequestDocflowV5 value) {
+        if (revocationRequestsBuilder_ == null) {
+          if (value == null) {
+            throw new NullPointerException();
+          }
+          ensureRevocationRequestsIsMutable();
+          revocationRequests_.add(index, value);
+          onChanged();
+        } else {
+          revocationRequestsBuilder_.addMessage(index, value);
+        }
+        return this;
+      }
+      /**
+       * <code>repeated .Diadoc.Api.Proto.Docflow.RevocationRequestDocflowV5 RevocationRequests = 8;</code>
+       */
+      public Builder addRevocationRequests(
+          Diadoc.Api.Proto.Docflow.RevocationDocflowV5Protos.RevocationRequestDocflowV5.Builder builderForValue) {
+        if (revocationRequestsBuilder_ == null) {
+          ensureRevocationRequestsIsMutable();
+          revocationRequests_.add(builderForValue.build());
+          onChanged();
+        } else {
+          revocationRequestsBuilder_.addMessage(builderForValue.build());
+        }
+        return this;
+      }
+      /**
+       * <code>repeated .Diadoc.Api.Proto.Docflow.RevocationRequestDocflowV5 RevocationRequests = 8;</code>
+       */
+      public Builder addRevocationRequests(
+          int index, Diadoc.Api.Proto.Docflow.RevocationDocflowV5Protos.RevocationRequestDocflowV5.Builder builderForValue) {
+        if (revocationRequestsBuilder_ == null) {
+          ensureRevocationRequestsIsMutable();
+          revocationRequests_.add(index, builderForValue.build());
+          onChanged();
+        } else {
+          revocationRequestsBuilder_.addMessage(index, builderForValue.build());
+        }
+        return this;
+      }
+      /**
+       * <code>repeated .Diadoc.Api.Proto.Docflow.RevocationRequestDocflowV5 RevocationRequests = 8;</code>
+       */
+      public Builder addAllRevocationRequests(
+          java.lang.Iterable<? extends Diadoc.Api.Proto.Docflow.RevocationDocflowV5Protos.RevocationRequestDocflowV5> values) {
+        if (revocationRequestsBuilder_ == null) {
+          ensureRevocationRequestsIsMutable();
+          com.google.protobuf.AbstractMessageLite.Builder.addAll(
+              values, revocationRequests_);
+          onChanged();
+        } else {
+          revocationRequestsBuilder_.addAllMessages(values);
+        }
+        return this;
+      }
+      /**
+       * <code>repeated .Diadoc.Api.Proto.Docflow.RevocationRequestDocflowV5 RevocationRequests = 8;</code>
+       */
+      public Builder clearRevocationRequests() {
+        if (revocationRequestsBuilder_ == null) {
+          revocationRequests_ = java.util.Collections.emptyList();
+          bitField0_ = (bitField0_ & ~0x00000080);
+          onChanged();
+        } else {
+          revocationRequestsBuilder_.clear();
+        }
+        return this;
+      }
+      /**
+       * <code>repeated .Diadoc.Api.Proto.Docflow.RevocationRequestDocflowV5 RevocationRequests = 8;</code>
+       */
+      public Builder removeRevocationRequests(int index) {
+        if (revocationRequestsBuilder_ == null) {
+          ensureRevocationRequestsIsMutable();
+          revocationRequests_.remove(index);
+          onChanged();
+        } else {
+          revocationRequestsBuilder_.remove(index);
+        }
+        return this;
+      }
+      /**
+       * <code>repeated .Diadoc.Api.Proto.Docflow.RevocationRequestDocflowV5 RevocationRequests = 8;</code>
+       */
+      public Diadoc.Api.Proto.Docflow.RevocationDocflowV5Protos.RevocationRequestDocflowV5.Builder getRevocationRequestsBuilder(
+          int index) {
+        return getRevocationRequestsFieldBuilder().getBuilder(index);
+      }
+      /**
+       * <code>repeated .Diadoc.Api.Proto.Docflow.RevocationRequestDocflowV5 RevocationRequests = 8;</code>
+       */
+      public Diadoc.Api.Proto.Docflow.RevocationDocflowV5Protos.RevocationRequestDocflowV5OrBuilder getRevocationRequestsOrBuilder(
+          int index) {
+        if (revocationRequestsBuilder_ == null) {
+          return revocationRequests_.get(index);  } else {
+          return revocationRequestsBuilder_.getMessageOrBuilder(index);
+        }
+      }
+      /**
+       * <code>repeated .Diadoc.Api.Proto.Docflow.RevocationRequestDocflowV5 RevocationRequests = 8;</code>
+       */
+      public java.util.List<? extends Diadoc.Api.Proto.Docflow.RevocationDocflowV5Protos.RevocationRequestDocflowV5OrBuilder> 
+           getRevocationRequestsOrBuilderList() {
+        if (revocationRequestsBuilder_ != null) {
+          return revocationRequestsBuilder_.getMessageOrBuilderList();
+        } else {
+          return java.util.Collections.unmodifiableList(revocationRequests_);
+        }
+      }
+      /**
+       * <code>repeated .Diadoc.Api.Proto.Docflow.RevocationRequestDocflowV5 RevocationRequests = 8;</code>
+       */
+      public Diadoc.Api.Proto.Docflow.RevocationDocflowV5Protos.RevocationRequestDocflowV5.Builder addRevocationRequestsBuilder() {
+        return getRevocationRequestsFieldBuilder().addBuilder(
+            Diadoc.Api.Proto.Docflow.RevocationDocflowV5Protos.RevocationRequestDocflowV5.getDefaultInstance());
+      }
+      /**
+       * <code>repeated .Diadoc.Api.Proto.Docflow.RevocationRequestDocflowV5 RevocationRequests = 8;</code>
+       */
+      public Diadoc.Api.Proto.Docflow.RevocationDocflowV5Protos.RevocationRequestDocflowV5.Builder addRevocationRequestsBuilder(
+          int index) {
+        return getRevocationRequestsFieldBuilder().addBuilder(
+            index, Diadoc.Api.Proto.Docflow.RevocationDocflowV5Protos.RevocationRequestDocflowV5.getDefaultInstance());
+      }
+      /**
+       * <code>repeated .Diadoc.Api.Proto.Docflow.RevocationRequestDocflowV5 RevocationRequests = 8;</code>
+       */
+      public java.util.List<Diadoc.Api.Proto.Docflow.RevocationDocflowV5Protos.RevocationRequestDocflowV5.Builder> 
+           getRevocationRequestsBuilderList() {
+        return getRevocationRequestsFieldBuilder().getBuilderList();
+      }
+      private com.google.protobuf.RepeatedFieldBuilder<
+          Diadoc.Api.Proto.Docflow.RevocationDocflowV5Protos.RevocationRequestDocflowV5, Diadoc.Api.Proto.Docflow.RevocationDocflowV5Protos.RevocationRequestDocflowV5.Builder, Diadoc.Api.Proto.Docflow.RevocationDocflowV5Protos.RevocationRequestDocflowV5OrBuilder> 
+          getRevocationRequestsFieldBuilder() {
+        if (revocationRequestsBuilder_ == null) {
+          revocationRequestsBuilder_ = new com.google.protobuf.RepeatedFieldBuilder<
+              Diadoc.Api.Proto.Docflow.RevocationDocflowV5Protos.RevocationRequestDocflowV5, Diadoc.Api.Proto.Docflow.RevocationDocflowV5Protos.RevocationRequestDocflowV5.Builder, Diadoc.Api.Proto.Docflow.RevocationDocflowV5Protos.RevocationRequestDocflowV5OrBuilder>(
+                  revocationRequests_,
+                  ((bitField0_ & 0x00000080) != 0),
+                  getParentForChildren(),
+                  isClean());
+          revocationRequests_ = null;
+        }
+        return revocationRequestsBuilder_;
+      }
+
       // @@protoc_insertion_point(builder_scope:Diadoc.Api.Proto.Docflow.RevocationDocflowV5)
     }
 
@@ -4570,7 +5167,7 @@ public final class RevocationDocflowV5Protos {
       "cflow/DocflowV3.proto\032\034Docflow/DocumentI" +
       "nfoV5.proto\032\034Docflow/OuterDocflowV5.prot" +
       "o\032!Docflow/RoamingNotification.proto\032!Do" +
-      "cflow/ResolutionDocflowV5.proto\"\243\002\n\032Revo" +
+      "cflow/ResolutionDocflowV5.proto\"\353\002\n\032Revo" +
       "cationRequestDocflowV5\022G\n\021RevocationRequ" +
       "est\030\001 \002(\0132,.Diadoc.Api.Proto.Docflow.Sig" +
       "nedAttachmentV3\022+\n\006SentAt\030\002 \001(\0132\033.Diadoc" +
@@ -4578,26 +5175,30 @@ public final class RevocationDocflowV5Protos {
       "\0132\033.Diadoc.Api.Proto.Timestamp\022J\n\023Roamin" +
       "gNotification\030\004 \001(\0132-.Diadoc.Api.Proto.D" +
       "ocflow.RoamingNotification\022\021\n\tPlainText\030" +
-      "\005 \001(\t\"\375\001\n\033RevocationResponseDocflowV5\022F\n" +
-      "\013Participant\030\001 \002(\01321.Diadoc.Api.Proto.Do" +
-      "cuments.DocumentParticipantV2\022\022\n\nIsFinis" +
-      "hed\030\002 \002(\010\0228\n\tSignature\030\003 \001(\0132%.Diadoc.Ap" +
-      "i.Proto.Docflow.SignatureV3\022H\n\tRejection" +
-      "\030\004 \001(\01325.Diadoc.Api.Proto.Docflow.Signat" +
-      "ureRejectionDocflowV4\"\337\003\n\023RevocationDocf" +
-      "lowV5\022\022\n\nIsFinished\030\001 \002(\010\022O\n\021RevocationR" +
-      "equest\030\002 \002(\01324.Diadoc.Api.Proto.Docflow." +
-      "RevocationRequestDocflowV5\022Q\n\022Revocation" +
-      "Response\030\003 \003(\01325.Diadoc.Api.Proto.Docflo" +
-      "w.RevocationResponseDocflowV5\022D\n\tInitiat" +
-      "or\030\004 \002(\01321.Diadoc.Api.Proto.Documents.Do" +
-      "cumentParticipantV2\022F\n\020RevocationStatus\030" +
-      "\005 \002(\0162,.Diadoc.Api.Proto.Documents.Revoc" +
-      "ationStatus\022A\n\nResolution\030\006 \001(\0132-.Diadoc" +
-      ".Api.Proto.Docflow.ResolutionDocflowV5\022?" +
-      "\n\rOuterDocflows\030\007 \003(\0132(.Diadoc.Api.Proto" +
-      ".Docflow.OuterDocflowV5B\033B\031RevocationDoc" +
-      "flowV5Protos"
+      "\005 \001(\t\022F\n\013Participant\030\006 \001(\01321.Diadoc.Api." +
+      "Proto.Documents.DocumentParticipantV2\"\375\001" +
+      "\n\033RevocationResponseDocflowV5\022F\n\013Partici" +
+      "pant\030\001 \002(\01321.Diadoc.Api.Proto.Documents." +
+      "DocumentParticipantV2\022\022\n\nIsFinished\030\002 \002(" +
+      "\010\0228\n\tSignature\030\003 \001(\0132%.Diadoc.Api.Proto." +
+      "Docflow.SignatureV3\022H\n\tRejection\030\004 \001(\01325" +
+      ".Diadoc.Api.Proto.Docflow.SignatureRejec" +
+      "tionDocflowV4\"\261\004\n\023RevocationDocflowV5\022\022\n" +
+      "\nIsFinished\030\001 \002(\010\022O\n\021RevocationRequest\030\002" +
+      " \002(\01324.Diadoc.Api.Proto.Docflow.Revocati" +
+      "onRequestDocflowV5\022Q\n\022RevocationResponse" +
+      "\030\003 \003(\01325.Diadoc.Api.Proto.Docflow.Revoca" +
+      "tionResponseDocflowV5\022D\n\tInitiator\030\004 \002(\013" +
+      "21.Diadoc.Api.Proto.Documents.DocumentPa" +
+      "rticipantV2\022F\n\020RevocationStatus\030\005 \002(\0162,." +
+      "Diadoc.Api.Proto.Documents.RevocationSta" +
+      "tus\022A\n\nResolution\030\006 \001(\0132-.Diadoc.Api.Pro" +
+      "to.Docflow.ResolutionDocflowV5\022?\n\rOuterD" +
+      "ocflows\030\007 \003(\0132(.Diadoc.Api.Proto.Docflow" +
+      ".OuterDocflowV5\022P\n\022RevocationRequests\030\010 " +
+      "\003(\01324.Diadoc.Api.Proto.Docflow.Revocatio" +
+      "nRequestDocflowV5B\033B\031RevocationDocflowV5" +
+      "Protos"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor
       .internalBuildGeneratedFileFrom(descriptorData,
@@ -4618,7 +5219,7 @@ public final class RevocationDocflowV5Protos {
     internal_static_Diadoc_Api_Proto_Docflow_RevocationRequestDocflowV5_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessage.FieldAccessorTable(
         internal_static_Diadoc_Api_Proto_Docflow_RevocationRequestDocflowV5_descriptor,
-        new java.lang.String[] { "RevocationRequest", "SentAt", "DeliveredAt", "RoamingNotification", "PlainText", });
+        new java.lang.String[] { "RevocationRequest", "SentAt", "DeliveredAt", "RoamingNotification", "PlainText", "Participant", });
     internal_static_Diadoc_Api_Proto_Docflow_RevocationResponseDocflowV5_descriptor =
       getDescriptor().getMessageTypes().get(1);
     internal_static_Diadoc_Api_Proto_Docflow_RevocationResponseDocflowV5_fieldAccessorTable = new
@@ -4630,7 +5231,7 @@ public final class RevocationDocflowV5Protos {
     internal_static_Diadoc_Api_Proto_Docflow_RevocationDocflowV5_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessage.FieldAccessorTable(
         internal_static_Diadoc_Api_Proto_Docflow_RevocationDocflowV5_descriptor,
-        new java.lang.String[] { "IsFinished", "RevocationRequest", "RevocationResponse", "Initiator", "RevocationStatus", "Resolution", "OuterDocflows", });
+        new java.lang.String[] { "IsFinished", "RevocationRequest", "RevocationResponse", "Initiator", "RevocationStatus", "Resolution", "OuterDocflows", "RevocationRequests", });
     descriptor.resolveAllFeaturesImmutable();
     Diadoc.Api.Proto.TimestampProtos.getDescriptor();
     Diadoc.Api.Proto.Documents.DocumentProtos.getDescriptor();

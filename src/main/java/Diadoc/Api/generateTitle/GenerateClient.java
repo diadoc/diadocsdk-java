@@ -62,7 +62,7 @@ public class GenerateClient {
                                                       String messageId,
                                                       String attachmentId,
                                                       RevocationRequestInfo revocationRequestInfo) throws DiadocSdkException {
-        return generateRevocationRequestXml(boxId, messageId, attachmentId, revocationRequestInfo, null);
+        return generateRevocationRequestXml(boxId, messageId, attachmentId, revocationRequestInfo, null, null);
     }
 
     public GeneratedFile generateRevocationRequestXml(String boxId,
@@ -70,6 +70,15 @@ public class GenerateClient {
                                                       String attachmentId,
                                                       RevocationRequestInfo revocationRequestInfo,
                                                       @Nullable String contentTypeId) throws DiadocSdkException {
+        return generateRevocationRequestXml(boxId, messageId, attachmentId, revocationRequestInfo, contentTypeId, null);
+    }
+
+    public GeneratedFile generateRevocationRequestXml(String boxId,
+                                                      String messageId,
+                                                      String attachmentId,
+                                                      RevocationRequestInfo revocationRequestInfo,
+                                                      @Nullable String contentTypeId,
+                                                      @Nullable String participantId) throws DiadocSdkException {
         if (boxId == null) {
             throw new IllegalArgumentException("boxId");
         }
@@ -87,6 +96,7 @@ public class GenerateClient {
                     .addParameter("messageId", messageId)
                     .addParameter("attachmentId", attachmentId);
             Tools.addParameterIfNotNull(uriBuilder, "contentTypeId", contentTypeId);
+            Tools.addParameterIfNotNull(uriBuilder, "participantId", participantId);
             var request = RequestBuilder.post(uriBuilder.build())
                     .setEntity(new ByteArrayEntity(revocationRequestInfo.toByteArray()));
             return diadocHttpClient.performRequestWithGeneratedFile(request);
