@@ -104691,17 +104691,17 @@ public final class DiadocMessage_PostApiProtos {
         getParentEntityIdBytes();
 
     /**
-     * <code>required .Diadoc.Api.Proto.Events.SignedContent SignedContent = 2;</code>
+     * <code>optional .Diadoc.Api.Proto.Events.SignedContent SignedContent = 2;</code>
      * @return Whether the signedContent field is set.
      */
     boolean hasSignedContent();
     /**
-     * <code>required .Diadoc.Api.Proto.Events.SignedContent SignedContent = 2;</code>
+     * <code>optional .Diadoc.Api.Proto.Events.SignedContent SignedContent = 2;</code>
      * @return The signedContent.
      */
     Diadoc.Api.Proto.Events.DiadocMessage_PostApiProtos.SignedContent getSignedContent();
     /**
-     * <code>required .Diadoc.Api.Proto.Events.SignedContent SignedContent = 2;</code>
+     * <code>optional .Diadoc.Api.Proto.Events.SignedContent SignedContent = 2;</code>
      */
     Diadoc.Api.Proto.Events.DiadocMessage_PostApiProtos.SignedContentOrBuilder getSignedContentOrBuilder();
 
@@ -104729,6 +104729,30 @@ public final class DiadocMessage_PostApiProtos {
      */
     com.google.protobuf.ByteString
         getLabelsBytes(int index);
+
+    /**
+     * <code>repeated .Diadoc.Api.Proto.Events.RevocationRequestContentToPost Contents = 4;</code>
+     */
+    java.util.List<Diadoc.Api.Proto.Events.DiadocMessage_PostApiProtos.RevocationRequestContentToPost> 
+        getContentsList();
+    /**
+     * <code>repeated .Diadoc.Api.Proto.Events.RevocationRequestContentToPost Contents = 4;</code>
+     */
+    Diadoc.Api.Proto.Events.DiadocMessage_PostApiProtos.RevocationRequestContentToPost getContents(int index);
+    /**
+     * <code>repeated .Diadoc.Api.Proto.Events.RevocationRequestContentToPost Contents = 4;</code>
+     */
+    int getContentsCount();
+    /**
+     * <code>repeated .Diadoc.Api.Proto.Events.RevocationRequestContentToPost Contents = 4;</code>
+     */
+    java.util.List<? extends Diadoc.Api.Proto.Events.DiadocMessage_PostApiProtos.RevocationRequestContentToPostOrBuilder> 
+        getContentsOrBuilderList();
+    /**
+     * <code>repeated .Diadoc.Api.Proto.Events.RevocationRequestContentToPost Contents = 4;</code>
+     */
+    Diadoc.Api.Proto.Events.DiadocMessage_PostApiProtos.RevocationRequestContentToPostOrBuilder getContentsOrBuilder(
+        int index);
   }
   /**
    * Protobuf type {@code Diadoc.Api.Proto.Events.RevocationRequestAttachment}
@@ -104755,6 +104779,7 @@ public final class DiadocMessage_PostApiProtos {
       parentEntityId_ = "";
       labels_ =
           com.google.protobuf.LazyStringArrayList.emptyList();
+      contents_ = java.util.Collections.emptyList();
     }
 
     public static final com.google.protobuf.Descriptors.Descriptor
@@ -104823,7 +104848,7 @@ public final class DiadocMessage_PostApiProtos {
     public static final int SIGNEDCONTENT_FIELD_NUMBER = 2;
     private Diadoc.Api.Proto.Events.DiadocMessage_PostApiProtos.SignedContent signedContent_;
     /**
-     * <code>required .Diadoc.Api.Proto.Events.SignedContent SignedContent = 2;</code>
+     * <code>optional .Diadoc.Api.Proto.Events.SignedContent SignedContent = 2;</code>
      * @return Whether the signedContent field is set.
      */
     @java.lang.Override
@@ -104831,7 +104856,7 @@ public final class DiadocMessage_PostApiProtos {
       return ((bitField0_ & 0x00000002) != 0);
     }
     /**
-     * <code>required .Diadoc.Api.Proto.Events.SignedContent SignedContent = 2;</code>
+     * <code>optional .Diadoc.Api.Proto.Events.SignedContent SignedContent = 2;</code>
      * @return The signedContent.
      */
     @java.lang.Override
@@ -104839,7 +104864,7 @@ public final class DiadocMessage_PostApiProtos {
       return signedContent_ == null ? Diadoc.Api.Proto.Events.DiadocMessage_PostApiProtos.SignedContent.getDefaultInstance() : signedContent_;
     }
     /**
-     * <code>required .Diadoc.Api.Proto.Events.SignedContent SignedContent = 2;</code>
+     * <code>optional .Diadoc.Api.Proto.Events.SignedContent SignedContent = 2;</code>
      */
     @java.lang.Override
     public Diadoc.Api.Proto.Events.DiadocMessage_PostApiProtos.SignedContentOrBuilder getSignedContentOrBuilder() {
@@ -104883,6 +104908,47 @@ public final class DiadocMessage_PostApiProtos {
       return labels_.getByteString(index);
     }
 
+    public static final int CONTENTS_FIELD_NUMBER = 4;
+    @SuppressWarnings("serial")
+    private java.util.List<Diadoc.Api.Proto.Events.DiadocMessage_PostApiProtos.RevocationRequestContentToPost> contents_;
+    /**
+     * <code>repeated .Diadoc.Api.Proto.Events.RevocationRequestContentToPost Contents = 4;</code>
+     */
+    @java.lang.Override
+    public java.util.List<Diadoc.Api.Proto.Events.DiadocMessage_PostApiProtos.RevocationRequestContentToPost> getContentsList() {
+      return contents_;
+    }
+    /**
+     * <code>repeated .Diadoc.Api.Proto.Events.RevocationRequestContentToPost Contents = 4;</code>
+     */
+    @java.lang.Override
+    public java.util.List<? extends Diadoc.Api.Proto.Events.DiadocMessage_PostApiProtos.RevocationRequestContentToPostOrBuilder> 
+        getContentsOrBuilderList() {
+      return contents_;
+    }
+    /**
+     * <code>repeated .Diadoc.Api.Proto.Events.RevocationRequestContentToPost Contents = 4;</code>
+     */
+    @java.lang.Override
+    public int getContentsCount() {
+      return contents_.size();
+    }
+    /**
+     * <code>repeated .Diadoc.Api.Proto.Events.RevocationRequestContentToPost Contents = 4;</code>
+     */
+    @java.lang.Override
+    public Diadoc.Api.Proto.Events.DiadocMessage_PostApiProtos.RevocationRequestContentToPost getContents(int index) {
+      return contents_.get(index);
+    }
+    /**
+     * <code>repeated .Diadoc.Api.Proto.Events.RevocationRequestContentToPost Contents = 4;</code>
+     */
+    @java.lang.Override
+    public Diadoc.Api.Proto.Events.DiadocMessage_PostApiProtos.RevocationRequestContentToPostOrBuilder getContentsOrBuilder(
+        int index) {
+      return contents_.get(index);
+    }
+
     private byte memoizedIsInitialized = -1;
     @java.lang.Override
     public final boolean isInitialized() {
@@ -104894,13 +104960,17 @@ public final class DiadocMessage_PostApiProtos {
         memoizedIsInitialized = 0;
         return false;
       }
-      if (!hasSignedContent()) {
-        memoizedIsInitialized = 0;
-        return false;
+      if (hasSignedContent()) {
+        if (!getSignedContent().isInitialized()) {
+          memoizedIsInitialized = 0;
+          return false;
+        }
       }
-      if (!getSignedContent().isInitialized()) {
-        memoizedIsInitialized = 0;
-        return false;
+      for (int i = 0; i < getContentsCount(); i++) {
+        if (!getContents(i).isInitialized()) {
+          memoizedIsInitialized = 0;
+          return false;
+        }
       }
       memoizedIsInitialized = 1;
       return true;
@@ -104917,6 +104987,9 @@ public final class DiadocMessage_PostApiProtos {
       }
       for (int i = 0; i < labels_.size(); i++) {
         com.google.protobuf.GeneratedMessage.writeString(output, 3, labels_.getRaw(i));
+      }
+      for (int i = 0; i < contents_.size(); i++) {
+        output.writeMessage(4, contents_.get(i));
       }
       getUnknownFields().writeTo(output);
     }
@@ -104941,6 +105014,10 @@ public final class DiadocMessage_PostApiProtos {
         }
         size += dataSize;
         size += 1 * getLabelsList().size();
+      }
+      for (int i = 0; i < contents_.size(); i++) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeMessageSize(4, contents_.get(i));
       }
       size += getUnknownFields().getSerializedSize();
       memoizedSize = size;
@@ -104969,6 +105046,8 @@ public final class DiadocMessage_PostApiProtos {
       }
       if (!getLabelsList()
           .equals(other.getLabelsList())) return false;
+      if (!getContentsList()
+          .equals(other.getContentsList())) return false;
       if (!getUnknownFields().equals(other.getUnknownFields())) return false;
       return true;
     }
@@ -104991,6 +105070,10 @@ public final class DiadocMessage_PostApiProtos {
       if (getLabelsCount() > 0) {
         hash = (37 * hash) + LABELS_FIELD_NUMBER;
         hash = (53 * hash) + getLabelsList().hashCode();
+      }
+      if (getContentsCount() > 0) {
+        hash = (37 * hash) + CONTENTS_FIELD_NUMBER;
+        hash = (53 * hash) + getContentsList().hashCode();
       }
       hash = (29 * hash) + getUnknownFields().hashCode();
       memoizedHashCode = hash;
@@ -105123,6 +105206,7 @@ public final class DiadocMessage_PostApiProtos {
         if (com.google.protobuf.GeneratedMessage
                 .alwaysUseFieldBuilders) {
           getSignedContentFieldBuilder();
+          getContentsFieldBuilder();
         }
       }
       @java.lang.Override
@@ -105137,6 +105221,13 @@ public final class DiadocMessage_PostApiProtos {
         }
         labels_ =
             com.google.protobuf.LazyStringArrayList.emptyList();
+        if (contentsBuilder_ == null) {
+          contents_ = java.util.Collections.emptyList();
+        } else {
+          contents_ = null;
+          contentsBuilder_.clear();
+        }
+        bitField0_ = (bitField0_ & ~0x00000008);
         return this;
       }
 
@@ -105163,9 +105254,22 @@ public final class DiadocMessage_PostApiProtos {
       @java.lang.Override
       public Diadoc.Api.Proto.Events.DiadocMessage_PostApiProtos.RevocationRequestAttachment buildPartial() {
         Diadoc.Api.Proto.Events.DiadocMessage_PostApiProtos.RevocationRequestAttachment result = new Diadoc.Api.Proto.Events.DiadocMessage_PostApiProtos.RevocationRequestAttachment(this);
+        buildPartialRepeatedFields(result);
         if (bitField0_ != 0) { buildPartial0(result); }
         onBuilt();
         return result;
+      }
+
+      private void buildPartialRepeatedFields(Diadoc.Api.Proto.Events.DiadocMessage_PostApiProtos.RevocationRequestAttachment result) {
+        if (contentsBuilder_ == null) {
+          if (((bitField0_ & 0x00000008) != 0)) {
+            contents_ = java.util.Collections.unmodifiableList(contents_);
+            bitField0_ = (bitField0_ & ~0x00000008);
+          }
+          result.contents_ = contents_;
+        } else {
+          result.contents_ = contentsBuilder_.build();
+        }
       }
 
       private void buildPartial0(Diadoc.Api.Proto.Events.DiadocMessage_PostApiProtos.RevocationRequestAttachment result) {
@@ -105218,6 +105322,32 @@ public final class DiadocMessage_PostApiProtos {
           }
           onChanged();
         }
+        if (contentsBuilder_ == null) {
+          if (!other.contents_.isEmpty()) {
+            if (contents_.isEmpty()) {
+              contents_ = other.contents_;
+              bitField0_ = (bitField0_ & ~0x00000008);
+            } else {
+              ensureContentsIsMutable();
+              contents_.addAll(other.contents_);
+            }
+            onChanged();
+          }
+        } else {
+          if (!other.contents_.isEmpty()) {
+            if (contentsBuilder_.isEmpty()) {
+              contentsBuilder_.dispose();
+              contentsBuilder_ = null;
+              contents_ = other.contents_;
+              bitField0_ = (bitField0_ & ~0x00000008);
+              contentsBuilder_ = 
+                com.google.protobuf.GeneratedMessage.alwaysUseFieldBuilders ?
+                   getContentsFieldBuilder() : null;
+            } else {
+              contentsBuilder_.addAllMessages(other.contents_);
+            }
+          }
+        }
         this.mergeUnknownFields(other.getUnknownFields());
         onChanged();
         return this;
@@ -105228,11 +105358,15 @@ public final class DiadocMessage_PostApiProtos {
         if (!hasParentEntityId()) {
           return false;
         }
-        if (!hasSignedContent()) {
-          return false;
+        if (hasSignedContent()) {
+          if (!getSignedContent().isInitialized()) {
+            return false;
+          }
         }
-        if (!getSignedContent().isInitialized()) {
-          return false;
+        for (int i = 0; i < getContentsCount(); i++) {
+          if (!getContents(i).isInitialized()) {
+            return false;
+          }
         }
         return true;
       }
@@ -105271,6 +105405,19 @@ public final class DiadocMessage_PostApiProtos {
                 labels_.add(bs);
                 break;
               } // case 26
+              case 34: {
+                Diadoc.Api.Proto.Events.DiadocMessage_PostApiProtos.RevocationRequestContentToPost m =
+                    input.readMessage(
+                        Diadoc.Api.Proto.Events.DiadocMessage_PostApiProtos.RevocationRequestContentToPost.parser(),
+                        extensionRegistry);
+                if (contentsBuilder_ == null) {
+                  ensureContentsIsMutable();
+                  contents_.add(m);
+                } else {
+                  contentsBuilder_.addMessage(m);
+                }
+                break;
+              } // case 34
               default: {
                 if (!super.parseUnknownField(input, extensionRegistry, tag)) {
                   done = true; // was an endgroup tag
@@ -105363,6 +105510,1124 @@ public final class DiadocMessage_PostApiProtos {
           com.google.protobuf.ByteString value) {
         if (value == null) { throw new NullPointerException(); }
         parentEntityId_ = value;
+        bitField0_ |= 0x00000001;
+        onChanged();
+        return this;
+      }
+
+      private Diadoc.Api.Proto.Events.DiadocMessage_PostApiProtos.SignedContent signedContent_;
+      private com.google.protobuf.SingleFieldBuilder<
+          Diadoc.Api.Proto.Events.DiadocMessage_PostApiProtos.SignedContent, Diadoc.Api.Proto.Events.DiadocMessage_PostApiProtos.SignedContent.Builder, Diadoc.Api.Proto.Events.DiadocMessage_PostApiProtos.SignedContentOrBuilder> signedContentBuilder_;
+      /**
+       * <code>optional .Diadoc.Api.Proto.Events.SignedContent SignedContent = 2;</code>
+       * @return Whether the signedContent field is set.
+       */
+      public boolean hasSignedContent() {
+        return ((bitField0_ & 0x00000002) != 0);
+      }
+      /**
+       * <code>optional .Diadoc.Api.Proto.Events.SignedContent SignedContent = 2;</code>
+       * @return The signedContent.
+       */
+      public Diadoc.Api.Proto.Events.DiadocMessage_PostApiProtos.SignedContent getSignedContent() {
+        if (signedContentBuilder_ == null) {
+          return signedContent_ == null ? Diadoc.Api.Proto.Events.DiadocMessage_PostApiProtos.SignedContent.getDefaultInstance() : signedContent_;
+        } else {
+          return signedContentBuilder_.getMessage();
+        }
+      }
+      /**
+       * <code>optional .Diadoc.Api.Proto.Events.SignedContent SignedContent = 2;</code>
+       */
+      public Builder setSignedContent(Diadoc.Api.Proto.Events.DiadocMessage_PostApiProtos.SignedContent value) {
+        if (signedContentBuilder_ == null) {
+          if (value == null) {
+            throw new NullPointerException();
+          }
+          signedContent_ = value;
+        } else {
+          signedContentBuilder_.setMessage(value);
+        }
+        bitField0_ |= 0x00000002;
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>optional .Diadoc.Api.Proto.Events.SignedContent SignedContent = 2;</code>
+       */
+      public Builder setSignedContent(
+          Diadoc.Api.Proto.Events.DiadocMessage_PostApiProtos.SignedContent.Builder builderForValue) {
+        if (signedContentBuilder_ == null) {
+          signedContent_ = builderForValue.build();
+        } else {
+          signedContentBuilder_.setMessage(builderForValue.build());
+        }
+        bitField0_ |= 0x00000002;
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>optional .Diadoc.Api.Proto.Events.SignedContent SignedContent = 2;</code>
+       */
+      public Builder mergeSignedContent(Diadoc.Api.Proto.Events.DiadocMessage_PostApiProtos.SignedContent value) {
+        if (signedContentBuilder_ == null) {
+          if (((bitField0_ & 0x00000002) != 0) &&
+            signedContent_ != null &&
+            signedContent_ != Diadoc.Api.Proto.Events.DiadocMessage_PostApiProtos.SignedContent.getDefaultInstance()) {
+            getSignedContentBuilder().mergeFrom(value);
+          } else {
+            signedContent_ = value;
+          }
+        } else {
+          signedContentBuilder_.mergeFrom(value);
+        }
+        if (signedContent_ != null) {
+          bitField0_ |= 0x00000002;
+          onChanged();
+        }
+        return this;
+      }
+      /**
+       * <code>optional .Diadoc.Api.Proto.Events.SignedContent SignedContent = 2;</code>
+       */
+      public Builder clearSignedContent() {
+        bitField0_ = (bitField0_ & ~0x00000002);
+        signedContent_ = null;
+        if (signedContentBuilder_ != null) {
+          signedContentBuilder_.dispose();
+          signedContentBuilder_ = null;
+        }
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>optional .Diadoc.Api.Proto.Events.SignedContent SignedContent = 2;</code>
+       */
+      public Diadoc.Api.Proto.Events.DiadocMessage_PostApiProtos.SignedContent.Builder getSignedContentBuilder() {
+        bitField0_ |= 0x00000002;
+        onChanged();
+        return getSignedContentFieldBuilder().getBuilder();
+      }
+      /**
+       * <code>optional .Diadoc.Api.Proto.Events.SignedContent SignedContent = 2;</code>
+       */
+      public Diadoc.Api.Proto.Events.DiadocMessage_PostApiProtos.SignedContentOrBuilder getSignedContentOrBuilder() {
+        if (signedContentBuilder_ != null) {
+          return signedContentBuilder_.getMessageOrBuilder();
+        } else {
+          return signedContent_ == null ?
+              Diadoc.Api.Proto.Events.DiadocMessage_PostApiProtos.SignedContent.getDefaultInstance() : signedContent_;
+        }
+      }
+      /**
+       * <code>optional .Diadoc.Api.Proto.Events.SignedContent SignedContent = 2;</code>
+       */
+      private com.google.protobuf.SingleFieldBuilder<
+          Diadoc.Api.Proto.Events.DiadocMessage_PostApiProtos.SignedContent, Diadoc.Api.Proto.Events.DiadocMessage_PostApiProtos.SignedContent.Builder, Diadoc.Api.Proto.Events.DiadocMessage_PostApiProtos.SignedContentOrBuilder> 
+          getSignedContentFieldBuilder() {
+        if (signedContentBuilder_ == null) {
+          signedContentBuilder_ = new com.google.protobuf.SingleFieldBuilder<
+              Diadoc.Api.Proto.Events.DiadocMessage_PostApiProtos.SignedContent, Diadoc.Api.Proto.Events.DiadocMessage_PostApiProtos.SignedContent.Builder, Diadoc.Api.Proto.Events.DiadocMessage_PostApiProtos.SignedContentOrBuilder>(
+                  getSignedContent(),
+                  getParentForChildren(),
+                  isClean());
+          signedContent_ = null;
+        }
+        return signedContentBuilder_;
+      }
+
+      private com.google.protobuf.LazyStringArrayList labels_ =
+          com.google.protobuf.LazyStringArrayList.emptyList();
+      private void ensureLabelsIsMutable() {
+        if (!labels_.isModifiable()) {
+          labels_ = new com.google.protobuf.LazyStringArrayList(labels_);
+        }
+        bitField0_ |= 0x00000004;
+      }
+      /**
+       * <code>repeated string Labels = 3;</code>
+       * @return A list containing the labels.
+       */
+      public com.google.protobuf.ProtocolStringList
+          getLabelsList() {
+        labels_.makeImmutable();
+        return labels_;
+      }
+      /**
+       * <code>repeated string Labels = 3;</code>
+       * @return The count of labels.
+       */
+      public int getLabelsCount() {
+        return labels_.size();
+      }
+      /**
+       * <code>repeated string Labels = 3;</code>
+       * @param index The index of the element to return.
+       * @return The labels at the given index.
+       */
+      public java.lang.String getLabels(int index) {
+        return labels_.get(index);
+      }
+      /**
+       * <code>repeated string Labels = 3;</code>
+       * @param index The index of the value to return.
+       * @return The bytes of the labels at the given index.
+       */
+      public com.google.protobuf.ByteString
+          getLabelsBytes(int index) {
+        return labels_.getByteString(index);
+      }
+      /**
+       * <code>repeated string Labels = 3;</code>
+       * @param index The index to set the value at.
+       * @param value The labels to set.
+       * @return This builder for chaining.
+       */
+      public Builder setLabels(
+          int index, java.lang.String value) {
+        if (value == null) { throw new NullPointerException(); }
+        ensureLabelsIsMutable();
+        labels_.set(index, value);
+        bitField0_ |= 0x00000004;
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>repeated string Labels = 3;</code>
+       * @param value The labels to add.
+       * @return This builder for chaining.
+       */
+      public Builder addLabels(
+          java.lang.String value) {
+        if (value == null) { throw new NullPointerException(); }
+        ensureLabelsIsMutable();
+        labels_.add(value);
+        bitField0_ |= 0x00000004;
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>repeated string Labels = 3;</code>
+       * @param values The labels to add.
+       * @return This builder for chaining.
+       */
+      public Builder addAllLabels(
+          java.lang.Iterable<java.lang.String> values) {
+        ensureLabelsIsMutable();
+        com.google.protobuf.AbstractMessageLite.Builder.addAll(
+            values, labels_);
+        bitField0_ |= 0x00000004;
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>repeated string Labels = 3;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearLabels() {
+        labels_ =
+          com.google.protobuf.LazyStringArrayList.emptyList();
+        bitField0_ = (bitField0_ & ~0x00000004);;
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>repeated string Labels = 3;</code>
+       * @param value The bytes of the labels to add.
+       * @return This builder for chaining.
+       */
+      public Builder addLabelsBytes(
+          com.google.protobuf.ByteString value) {
+        if (value == null) { throw new NullPointerException(); }
+        ensureLabelsIsMutable();
+        labels_.add(value);
+        bitField0_ |= 0x00000004;
+        onChanged();
+        return this;
+      }
+
+      private java.util.List<Diadoc.Api.Proto.Events.DiadocMessage_PostApiProtos.RevocationRequestContentToPost> contents_ =
+        java.util.Collections.emptyList();
+      private void ensureContentsIsMutable() {
+        if (!((bitField0_ & 0x00000008) != 0)) {
+          contents_ = new java.util.ArrayList<Diadoc.Api.Proto.Events.DiadocMessage_PostApiProtos.RevocationRequestContentToPost>(contents_);
+          bitField0_ |= 0x00000008;
+         }
+      }
+
+      private com.google.protobuf.RepeatedFieldBuilder<
+          Diadoc.Api.Proto.Events.DiadocMessage_PostApiProtos.RevocationRequestContentToPost, Diadoc.Api.Proto.Events.DiadocMessage_PostApiProtos.RevocationRequestContentToPost.Builder, Diadoc.Api.Proto.Events.DiadocMessage_PostApiProtos.RevocationRequestContentToPostOrBuilder> contentsBuilder_;
+
+      /**
+       * <code>repeated .Diadoc.Api.Proto.Events.RevocationRequestContentToPost Contents = 4;</code>
+       */
+      public java.util.List<Diadoc.Api.Proto.Events.DiadocMessage_PostApiProtos.RevocationRequestContentToPost> getContentsList() {
+        if (contentsBuilder_ == null) {
+          return java.util.Collections.unmodifiableList(contents_);
+        } else {
+          return contentsBuilder_.getMessageList();
+        }
+      }
+      /**
+       * <code>repeated .Diadoc.Api.Proto.Events.RevocationRequestContentToPost Contents = 4;</code>
+       */
+      public int getContentsCount() {
+        if (contentsBuilder_ == null) {
+          return contents_.size();
+        } else {
+          return contentsBuilder_.getCount();
+        }
+      }
+      /**
+       * <code>repeated .Diadoc.Api.Proto.Events.RevocationRequestContentToPost Contents = 4;</code>
+       */
+      public Diadoc.Api.Proto.Events.DiadocMessage_PostApiProtos.RevocationRequestContentToPost getContents(int index) {
+        if (contentsBuilder_ == null) {
+          return contents_.get(index);
+        } else {
+          return contentsBuilder_.getMessage(index);
+        }
+      }
+      /**
+       * <code>repeated .Diadoc.Api.Proto.Events.RevocationRequestContentToPost Contents = 4;</code>
+       */
+      public Builder setContents(
+          int index, Diadoc.Api.Proto.Events.DiadocMessage_PostApiProtos.RevocationRequestContentToPost value) {
+        if (contentsBuilder_ == null) {
+          if (value == null) {
+            throw new NullPointerException();
+          }
+          ensureContentsIsMutable();
+          contents_.set(index, value);
+          onChanged();
+        } else {
+          contentsBuilder_.setMessage(index, value);
+        }
+        return this;
+      }
+      /**
+       * <code>repeated .Diadoc.Api.Proto.Events.RevocationRequestContentToPost Contents = 4;</code>
+       */
+      public Builder setContents(
+          int index, Diadoc.Api.Proto.Events.DiadocMessage_PostApiProtos.RevocationRequestContentToPost.Builder builderForValue) {
+        if (contentsBuilder_ == null) {
+          ensureContentsIsMutable();
+          contents_.set(index, builderForValue.build());
+          onChanged();
+        } else {
+          contentsBuilder_.setMessage(index, builderForValue.build());
+        }
+        return this;
+      }
+      /**
+       * <code>repeated .Diadoc.Api.Proto.Events.RevocationRequestContentToPost Contents = 4;</code>
+       */
+      public Builder addContents(Diadoc.Api.Proto.Events.DiadocMessage_PostApiProtos.RevocationRequestContentToPost value) {
+        if (contentsBuilder_ == null) {
+          if (value == null) {
+            throw new NullPointerException();
+          }
+          ensureContentsIsMutable();
+          contents_.add(value);
+          onChanged();
+        } else {
+          contentsBuilder_.addMessage(value);
+        }
+        return this;
+      }
+      /**
+       * <code>repeated .Diadoc.Api.Proto.Events.RevocationRequestContentToPost Contents = 4;</code>
+       */
+      public Builder addContents(
+          int index, Diadoc.Api.Proto.Events.DiadocMessage_PostApiProtos.RevocationRequestContentToPost value) {
+        if (contentsBuilder_ == null) {
+          if (value == null) {
+            throw new NullPointerException();
+          }
+          ensureContentsIsMutable();
+          contents_.add(index, value);
+          onChanged();
+        } else {
+          contentsBuilder_.addMessage(index, value);
+        }
+        return this;
+      }
+      /**
+       * <code>repeated .Diadoc.Api.Proto.Events.RevocationRequestContentToPost Contents = 4;</code>
+       */
+      public Builder addContents(
+          Diadoc.Api.Proto.Events.DiadocMessage_PostApiProtos.RevocationRequestContentToPost.Builder builderForValue) {
+        if (contentsBuilder_ == null) {
+          ensureContentsIsMutable();
+          contents_.add(builderForValue.build());
+          onChanged();
+        } else {
+          contentsBuilder_.addMessage(builderForValue.build());
+        }
+        return this;
+      }
+      /**
+       * <code>repeated .Diadoc.Api.Proto.Events.RevocationRequestContentToPost Contents = 4;</code>
+       */
+      public Builder addContents(
+          int index, Diadoc.Api.Proto.Events.DiadocMessage_PostApiProtos.RevocationRequestContentToPost.Builder builderForValue) {
+        if (contentsBuilder_ == null) {
+          ensureContentsIsMutable();
+          contents_.add(index, builderForValue.build());
+          onChanged();
+        } else {
+          contentsBuilder_.addMessage(index, builderForValue.build());
+        }
+        return this;
+      }
+      /**
+       * <code>repeated .Diadoc.Api.Proto.Events.RevocationRequestContentToPost Contents = 4;</code>
+       */
+      public Builder addAllContents(
+          java.lang.Iterable<? extends Diadoc.Api.Proto.Events.DiadocMessage_PostApiProtos.RevocationRequestContentToPost> values) {
+        if (contentsBuilder_ == null) {
+          ensureContentsIsMutable();
+          com.google.protobuf.AbstractMessageLite.Builder.addAll(
+              values, contents_);
+          onChanged();
+        } else {
+          contentsBuilder_.addAllMessages(values);
+        }
+        return this;
+      }
+      /**
+       * <code>repeated .Diadoc.Api.Proto.Events.RevocationRequestContentToPost Contents = 4;</code>
+       */
+      public Builder clearContents() {
+        if (contentsBuilder_ == null) {
+          contents_ = java.util.Collections.emptyList();
+          bitField0_ = (bitField0_ & ~0x00000008);
+          onChanged();
+        } else {
+          contentsBuilder_.clear();
+        }
+        return this;
+      }
+      /**
+       * <code>repeated .Diadoc.Api.Proto.Events.RevocationRequestContentToPost Contents = 4;</code>
+       */
+      public Builder removeContents(int index) {
+        if (contentsBuilder_ == null) {
+          ensureContentsIsMutable();
+          contents_.remove(index);
+          onChanged();
+        } else {
+          contentsBuilder_.remove(index);
+        }
+        return this;
+      }
+      /**
+       * <code>repeated .Diadoc.Api.Proto.Events.RevocationRequestContentToPost Contents = 4;</code>
+       */
+      public Diadoc.Api.Proto.Events.DiadocMessage_PostApiProtos.RevocationRequestContentToPost.Builder getContentsBuilder(
+          int index) {
+        return getContentsFieldBuilder().getBuilder(index);
+      }
+      /**
+       * <code>repeated .Diadoc.Api.Proto.Events.RevocationRequestContentToPost Contents = 4;</code>
+       */
+      public Diadoc.Api.Proto.Events.DiadocMessage_PostApiProtos.RevocationRequestContentToPostOrBuilder getContentsOrBuilder(
+          int index) {
+        if (contentsBuilder_ == null) {
+          return contents_.get(index);  } else {
+          return contentsBuilder_.getMessageOrBuilder(index);
+        }
+      }
+      /**
+       * <code>repeated .Diadoc.Api.Proto.Events.RevocationRequestContentToPost Contents = 4;</code>
+       */
+      public java.util.List<? extends Diadoc.Api.Proto.Events.DiadocMessage_PostApiProtos.RevocationRequestContentToPostOrBuilder> 
+           getContentsOrBuilderList() {
+        if (contentsBuilder_ != null) {
+          return contentsBuilder_.getMessageOrBuilderList();
+        } else {
+          return java.util.Collections.unmodifiableList(contents_);
+        }
+      }
+      /**
+       * <code>repeated .Diadoc.Api.Proto.Events.RevocationRequestContentToPost Contents = 4;</code>
+       */
+      public Diadoc.Api.Proto.Events.DiadocMessage_PostApiProtos.RevocationRequestContentToPost.Builder addContentsBuilder() {
+        return getContentsFieldBuilder().addBuilder(
+            Diadoc.Api.Proto.Events.DiadocMessage_PostApiProtos.RevocationRequestContentToPost.getDefaultInstance());
+      }
+      /**
+       * <code>repeated .Diadoc.Api.Proto.Events.RevocationRequestContentToPost Contents = 4;</code>
+       */
+      public Diadoc.Api.Proto.Events.DiadocMessage_PostApiProtos.RevocationRequestContentToPost.Builder addContentsBuilder(
+          int index) {
+        return getContentsFieldBuilder().addBuilder(
+            index, Diadoc.Api.Proto.Events.DiadocMessage_PostApiProtos.RevocationRequestContentToPost.getDefaultInstance());
+      }
+      /**
+       * <code>repeated .Diadoc.Api.Proto.Events.RevocationRequestContentToPost Contents = 4;</code>
+       */
+      public java.util.List<Diadoc.Api.Proto.Events.DiadocMessage_PostApiProtos.RevocationRequestContentToPost.Builder> 
+           getContentsBuilderList() {
+        return getContentsFieldBuilder().getBuilderList();
+      }
+      private com.google.protobuf.RepeatedFieldBuilder<
+          Diadoc.Api.Proto.Events.DiadocMessage_PostApiProtos.RevocationRequestContentToPost, Diadoc.Api.Proto.Events.DiadocMessage_PostApiProtos.RevocationRequestContentToPost.Builder, Diadoc.Api.Proto.Events.DiadocMessage_PostApiProtos.RevocationRequestContentToPostOrBuilder> 
+          getContentsFieldBuilder() {
+        if (contentsBuilder_ == null) {
+          contentsBuilder_ = new com.google.protobuf.RepeatedFieldBuilder<
+              Diadoc.Api.Proto.Events.DiadocMessage_PostApiProtos.RevocationRequestContentToPost, Diadoc.Api.Proto.Events.DiadocMessage_PostApiProtos.RevocationRequestContentToPost.Builder, Diadoc.Api.Proto.Events.DiadocMessage_PostApiProtos.RevocationRequestContentToPostOrBuilder>(
+                  contents_,
+                  ((bitField0_ & 0x00000008) != 0),
+                  getParentForChildren(),
+                  isClean());
+          contents_ = null;
+        }
+        return contentsBuilder_;
+      }
+
+      // @@protoc_insertion_point(builder_scope:Diadoc.Api.Proto.Events.RevocationRequestAttachment)
+    }
+
+    // @@protoc_insertion_point(class_scope:Diadoc.Api.Proto.Events.RevocationRequestAttachment)
+    private static final Diadoc.Api.Proto.Events.DiadocMessage_PostApiProtos.RevocationRequestAttachment DEFAULT_INSTANCE;
+    static {
+      DEFAULT_INSTANCE = new Diadoc.Api.Proto.Events.DiadocMessage_PostApiProtos.RevocationRequestAttachment();
+    }
+
+    public static Diadoc.Api.Proto.Events.DiadocMessage_PostApiProtos.RevocationRequestAttachment getDefaultInstance() {
+      return DEFAULT_INSTANCE;
+    }
+
+    private static final com.google.protobuf.Parser<RevocationRequestAttachment>
+        PARSER = new com.google.protobuf.AbstractParser<RevocationRequestAttachment>() {
+      @java.lang.Override
+      public RevocationRequestAttachment parsePartialFrom(
+          com.google.protobuf.CodedInputStream input,
+          com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+          throws com.google.protobuf.InvalidProtocolBufferException {
+        Builder builder = newBuilder();
+        try {
+          builder.mergeFrom(input, extensionRegistry);
+        } catch (com.google.protobuf.InvalidProtocolBufferException e) {
+          throw e.setUnfinishedMessage(builder.buildPartial());
+        } catch (com.google.protobuf.UninitializedMessageException e) {
+          throw e.asInvalidProtocolBufferException().setUnfinishedMessage(builder.buildPartial());
+        } catch (java.io.IOException e) {
+          throw new com.google.protobuf.InvalidProtocolBufferException(e)
+              .setUnfinishedMessage(builder.buildPartial());
+        }
+        return builder.buildPartial();
+      }
+    };
+
+    public static com.google.protobuf.Parser<RevocationRequestAttachment> parser() {
+      return PARSER;
+    }
+
+    @java.lang.Override
+    public com.google.protobuf.Parser<RevocationRequestAttachment> getParserForType() {
+      return PARSER;
+    }
+
+    @java.lang.Override
+    public Diadoc.Api.Proto.Events.DiadocMessage_PostApiProtos.RevocationRequestAttachment getDefaultInstanceForType() {
+      return DEFAULT_INSTANCE;
+    }
+
+  }
+
+  public interface RevocationRequestContentToPostOrBuilder extends
+      // @@protoc_insertion_point(interface_extends:Diadoc.Api.Proto.Events.RevocationRequestContentToPost)
+      com.google.protobuf.MessageOrBuilder {
+
+    /**
+     * <code>required string ParticipantId = 1;</code>
+     * @return Whether the participantId field is set.
+     */
+    boolean hasParticipantId();
+    /**
+     * <code>required string ParticipantId = 1;</code>
+     * @return The participantId.
+     */
+    java.lang.String getParticipantId();
+    /**
+     * <code>required string ParticipantId = 1;</code>
+     * @return The bytes for participantId.
+     */
+    com.google.protobuf.ByteString
+        getParticipantIdBytes();
+
+    /**
+     * <code>required .Diadoc.Api.Proto.Events.SignedContent SignedContent = 2;</code>
+     * @return Whether the signedContent field is set.
+     */
+    boolean hasSignedContent();
+    /**
+     * <code>required .Diadoc.Api.Proto.Events.SignedContent SignedContent = 2;</code>
+     * @return The signedContent.
+     */
+    Diadoc.Api.Proto.Events.DiadocMessage_PostApiProtos.SignedContent getSignedContent();
+    /**
+     * <code>required .Diadoc.Api.Proto.Events.SignedContent SignedContent = 2;</code>
+     */
+    Diadoc.Api.Proto.Events.DiadocMessage_PostApiProtos.SignedContentOrBuilder getSignedContentOrBuilder();
+  }
+  /**
+   * Protobuf type {@code Diadoc.Api.Proto.Events.RevocationRequestContentToPost}
+   */
+  public static final class RevocationRequestContentToPost extends
+      com.google.protobuf.GeneratedMessage implements
+      // @@protoc_insertion_point(message_implements:Diadoc.Api.Proto.Events.RevocationRequestContentToPost)
+      RevocationRequestContentToPostOrBuilder {
+  private static final long serialVersionUID = 0L;
+    static {
+      com.google.protobuf.RuntimeVersion.validateProtobufGencodeVersion(
+        com.google.protobuf.RuntimeVersion.RuntimeDomain.PUBLIC,
+        /* major= */ 4,
+        /* minor= */ 28,
+        /* patch= */ 3,
+        /* suffix= */ "",
+        RevocationRequestContentToPost.class.getName());
+    }
+    // Use RevocationRequestContentToPost.newBuilder() to construct.
+    private RevocationRequestContentToPost(com.google.protobuf.GeneratedMessage.Builder<?> builder) {
+      super(builder);
+    }
+    private RevocationRequestContentToPost() {
+      participantId_ = "";
+    }
+
+    public static final com.google.protobuf.Descriptors.Descriptor
+        getDescriptor() {
+      return Diadoc.Api.Proto.Events.DiadocMessage_PostApiProtos.internal_static_Diadoc_Api_Proto_Events_RevocationRequestContentToPost_descriptor;
+    }
+
+    @java.lang.Override
+    protected com.google.protobuf.GeneratedMessage.FieldAccessorTable
+        internalGetFieldAccessorTable() {
+      return Diadoc.Api.Proto.Events.DiadocMessage_PostApiProtos.internal_static_Diadoc_Api_Proto_Events_RevocationRequestContentToPost_fieldAccessorTable
+          .ensureFieldAccessorsInitialized(
+              Diadoc.Api.Proto.Events.DiadocMessage_PostApiProtos.RevocationRequestContentToPost.class, Diadoc.Api.Proto.Events.DiadocMessage_PostApiProtos.RevocationRequestContentToPost.Builder.class);
+    }
+
+    private int bitField0_;
+    public static final int PARTICIPANTID_FIELD_NUMBER = 1;
+    @SuppressWarnings("serial")
+    private volatile java.lang.Object participantId_ = "";
+    /**
+     * <code>required string ParticipantId = 1;</code>
+     * @return Whether the participantId field is set.
+     */
+    @java.lang.Override
+    public boolean hasParticipantId() {
+      return ((bitField0_ & 0x00000001) != 0);
+    }
+    /**
+     * <code>required string ParticipantId = 1;</code>
+     * @return The participantId.
+     */
+    @java.lang.Override
+    public java.lang.String getParticipantId() {
+      java.lang.Object ref = participantId_;
+      if (ref instanceof java.lang.String) {
+        return (java.lang.String) ref;
+      } else {
+        com.google.protobuf.ByteString bs = 
+            (com.google.protobuf.ByteString) ref;
+        java.lang.String s = bs.toStringUtf8();
+        if (bs.isValidUtf8()) {
+          participantId_ = s;
+        }
+        return s;
+      }
+    }
+    /**
+     * <code>required string ParticipantId = 1;</code>
+     * @return The bytes for participantId.
+     */
+    @java.lang.Override
+    public com.google.protobuf.ByteString
+        getParticipantIdBytes() {
+      java.lang.Object ref = participantId_;
+      if (ref instanceof java.lang.String) {
+        com.google.protobuf.ByteString b = 
+            com.google.protobuf.ByteString.copyFromUtf8(
+                (java.lang.String) ref);
+        participantId_ = b;
+        return b;
+      } else {
+        return (com.google.protobuf.ByteString) ref;
+      }
+    }
+
+    public static final int SIGNEDCONTENT_FIELD_NUMBER = 2;
+    private Diadoc.Api.Proto.Events.DiadocMessage_PostApiProtos.SignedContent signedContent_;
+    /**
+     * <code>required .Diadoc.Api.Proto.Events.SignedContent SignedContent = 2;</code>
+     * @return Whether the signedContent field is set.
+     */
+    @java.lang.Override
+    public boolean hasSignedContent() {
+      return ((bitField0_ & 0x00000002) != 0);
+    }
+    /**
+     * <code>required .Diadoc.Api.Proto.Events.SignedContent SignedContent = 2;</code>
+     * @return The signedContent.
+     */
+    @java.lang.Override
+    public Diadoc.Api.Proto.Events.DiadocMessage_PostApiProtos.SignedContent getSignedContent() {
+      return signedContent_ == null ? Diadoc.Api.Proto.Events.DiadocMessage_PostApiProtos.SignedContent.getDefaultInstance() : signedContent_;
+    }
+    /**
+     * <code>required .Diadoc.Api.Proto.Events.SignedContent SignedContent = 2;</code>
+     */
+    @java.lang.Override
+    public Diadoc.Api.Proto.Events.DiadocMessage_PostApiProtos.SignedContentOrBuilder getSignedContentOrBuilder() {
+      return signedContent_ == null ? Diadoc.Api.Proto.Events.DiadocMessage_PostApiProtos.SignedContent.getDefaultInstance() : signedContent_;
+    }
+
+    private byte memoizedIsInitialized = -1;
+    @java.lang.Override
+    public final boolean isInitialized() {
+      byte isInitialized = memoizedIsInitialized;
+      if (isInitialized == 1) return true;
+      if (isInitialized == 0) return false;
+
+      if (!hasParticipantId()) {
+        memoizedIsInitialized = 0;
+        return false;
+      }
+      if (!hasSignedContent()) {
+        memoizedIsInitialized = 0;
+        return false;
+      }
+      if (!getSignedContent().isInitialized()) {
+        memoizedIsInitialized = 0;
+        return false;
+      }
+      memoizedIsInitialized = 1;
+      return true;
+    }
+
+    @java.lang.Override
+    public void writeTo(com.google.protobuf.CodedOutputStream output)
+                        throws java.io.IOException {
+      if (((bitField0_ & 0x00000001) != 0)) {
+        com.google.protobuf.GeneratedMessage.writeString(output, 1, participantId_);
+      }
+      if (((bitField0_ & 0x00000002) != 0)) {
+        output.writeMessage(2, getSignedContent());
+      }
+      getUnknownFields().writeTo(output);
+    }
+
+    @java.lang.Override
+    public int getSerializedSize() {
+      int size = memoizedSize;
+      if (size != -1) return size;
+
+      size = 0;
+      if (((bitField0_ & 0x00000001) != 0)) {
+        size += com.google.protobuf.GeneratedMessage.computeStringSize(1, participantId_);
+      }
+      if (((bitField0_ & 0x00000002) != 0)) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeMessageSize(2, getSignedContent());
+      }
+      size += getUnknownFields().getSerializedSize();
+      memoizedSize = size;
+      return size;
+    }
+
+    @java.lang.Override
+    public boolean equals(final java.lang.Object obj) {
+      if (obj == this) {
+       return true;
+      }
+      if (!(obj instanceof Diadoc.Api.Proto.Events.DiadocMessage_PostApiProtos.RevocationRequestContentToPost)) {
+        return super.equals(obj);
+      }
+      Diadoc.Api.Proto.Events.DiadocMessage_PostApiProtos.RevocationRequestContentToPost other = (Diadoc.Api.Proto.Events.DiadocMessage_PostApiProtos.RevocationRequestContentToPost) obj;
+
+      if (hasParticipantId() != other.hasParticipantId()) return false;
+      if (hasParticipantId()) {
+        if (!getParticipantId()
+            .equals(other.getParticipantId())) return false;
+      }
+      if (hasSignedContent() != other.hasSignedContent()) return false;
+      if (hasSignedContent()) {
+        if (!getSignedContent()
+            .equals(other.getSignedContent())) return false;
+      }
+      if (!getUnknownFields().equals(other.getUnknownFields())) return false;
+      return true;
+    }
+
+    @java.lang.Override
+    public int hashCode() {
+      if (memoizedHashCode != 0) {
+        return memoizedHashCode;
+      }
+      int hash = 41;
+      hash = (19 * hash) + getDescriptor().hashCode();
+      if (hasParticipantId()) {
+        hash = (37 * hash) + PARTICIPANTID_FIELD_NUMBER;
+        hash = (53 * hash) + getParticipantId().hashCode();
+      }
+      if (hasSignedContent()) {
+        hash = (37 * hash) + SIGNEDCONTENT_FIELD_NUMBER;
+        hash = (53 * hash) + getSignedContent().hashCode();
+      }
+      hash = (29 * hash) + getUnknownFields().hashCode();
+      memoizedHashCode = hash;
+      return hash;
+    }
+
+    public static Diadoc.Api.Proto.Events.DiadocMessage_PostApiProtos.RevocationRequestContentToPost parseFrom(
+        java.nio.ByteBuffer data)
+        throws com.google.protobuf.InvalidProtocolBufferException {
+      return PARSER.parseFrom(data);
+    }
+    public static Diadoc.Api.Proto.Events.DiadocMessage_PostApiProtos.RevocationRequestContentToPost parseFrom(
+        java.nio.ByteBuffer data,
+        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+        throws com.google.protobuf.InvalidProtocolBufferException {
+      return PARSER.parseFrom(data, extensionRegistry);
+    }
+    public static Diadoc.Api.Proto.Events.DiadocMessage_PostApiProtos.RevocationRequestContentToPost parseFrom(
+        com.google.protobuf.ByteString data)
+        throws com.google.protobuf.InvalidProtocolBufferException {
+      return PARSER.parseFrom(data);
+    }
+    public static Diadoc.Api.Proto.Events.DiadocMessage_PostApiProtos.RevocationRequestContentToPost parseFrom(
+        com.google.protobuf.ByteString data,
+        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+        throws com.google.protobuf.InvalidProtocolBufferException {
+      return PARSER.parseFrom(data, extensionRegistry);
+    }
+    public static Diadoc.Api.Proto.Events.DiadocMessage_PostApiProtos.RevocationRequestContentToPost parseFrom(byte[] data)
+        throws com.google.protobuf.InvalidProtocolBufferException {
+      return PARSER.parseFrom(data);
+    }
+    public static Diadoc.Api.Proto.Events.DiadocMessage_PostApiProtos.RevocationRequestContentToPost parseFrom(
+        byte[] data,
+        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+        throws com.google.protobuf.InvalidProtocolBufferException {
+      return PARSER.parseFrom(data, extensionRegistry);
+    }
+    public static Diadoc.Api.Proto.Events.DiadocMessage_PostApiProtos.RevocationRequestContentToPost parseFrom(java.io.InputStream input)
+        throws java.io.IOException {
+      return com.google.protobuf.GeneratedMessage
+          .parseWithIOException(PARSER, input);
+    }
+    public static Diadoc.Api.Proto.Events.DiadocMessage_PostApiProtos.RevocationRequestContentToPost parseFrom(
+        java.io.InputStream input,
+        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+        throws java.io.IOException {
+      return com.google.protobuf.GeneratedMessage
+          .parseWithIOException(PARSER, input, extensionRegistry);
+    }
+
+    public static Diadoc.Api.Proto.Events.DiadocMessage_PostApiProtos.RevocationRequestContentToPost parseDelimitedFrom(java.io.InputStream input)
+        throws java.io.IOException {
+      return com.google.protobuf.GeneratedMessage
+          .parseDelimitedWithIOException(PARSER, input);
+    }
+
+    public static Diadoc.Api.Proto.Events.DiadocMessage_PostApiProtos.RevocationRequestContentToPost parseDelimitedFrom(
+        java.io.InputStream input,
+        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+        throws java.io.IOException {
+      return com.google.protobuf.GeneratedMessage
+          .parseDelimitedWithIOException(PARSER, input, extensionRegistry);
+    }
+    public static Diadoc.Api.Proto.Events.DiadocMessage_PostApiProtos.RevocationRequestContentToPost parseFrom(
+        com.google.protobuf.CodedInputStream input)
+        throws java.io.IOException {
+      return com.google.protobuf.GeneratedMessage
+          .parseWithIOException(PARSER, input);
+    }
+    public static Diadoc.Api.Proto.Events.DiadocMessage_PostApiProtos.RevocationRequestContentToPost parseFrom(
+        com.google.protobuf.CodedInputStream input,
+        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+        throws java.io.IOException {
+      return com.google.protobuf.GeneratedMessage
+          .parseWithIOException(PARSER, input, extensionRegistry);
+    }
+
+    @java.lang.Override
+    public Builder newBuilderForType() { return newBuilder(); }
+    public static Builder newBuilder() {
+      return DEFAULT_INSTANCE.toBuilder();
+    }
+    public static Builder newBuilder(Diadoc.Api.Proto.Events.DiadocMessage_PostApiProtos.RevocationRequestContentToPost prototype) {
+      return DEFAULT_INSTANCE.toBuilder().mergeFrom(prototype);
+    }
+    @java.lang.Override
+    public Builder toBuilder() {
+      return this == DEFAULT_INSTANCE
+          ? new Builder() : new Builder().mergeFrom(this);
+    }
+
+    @java.lang.Override
+    protected Builder newBuilderForType(
+        com.google.protobuf.GeneratedMessage.BuilderParent parent) {
+      Builder builder = new Builder(parent);
+      return builder;
+    }
+    /**
+     * Protobuf type {@code Diadoc.Api.Proto.Events.RevocationRequestContentToPost}
+     */
+    public static final class Builder extends
+        com.google.protobuf.GeneratedMessage.Builder<Builder> implements
+        // @@protoc_insertion_point(builder_implements:Diadoc.Api.Proto.Events.RevocationRequestContentToPost)
+        Diadoc.Api.Proto.Events.DiadocMessage_PostApiProtos.RevocationRequestContentToPostOrBuilder {
+      public static final com.google.protobuf.Descriptors.Descriptor
+          getDescriptor() {
+        return Diadoc.Api.Proto.Events.DiadocMessage_PostApiProtos.internal_static_Diadoc_Api_Proto_Events_RevocationRequestContentToPost_descriptor;
+      }
+
+      @java.lang.Override
+      protected com.google.protobuf.GeneratedMessage.FieldAccessorTable
+          internalGetFieldAccessorTable() {
+        return Diadoc.Api.Proto.Events.DiadocMessage_PostApiProtos.internal_static_Diadoc_Api_Proto_Events_RevocationRequestContentToPost_fieldAccessorTable
+            .ensureFieldAccessorsInitialized(
+                Diadoc.Api.Proto.Events.DiadocMessage_PostApiProtos.RevocationRequestContentToPost.class, Diadoc.Api.Proto.Events.DiadocMessage_PostApiProtos.RevocationRequestContentToPost.Builder.class);
+      }
+
+      // Construct using Diadoc.Api.Proto.Events.DiadocMessage_PostApiProtos.RevocationRequestContentToPost.newBuilder()
+      private Builder() {
+        maybeForceBuilderInitialization();
+      }
+
+      private Builder(
+          com.google.protobuf.GeneratedMessage.BuilderParent parent) {
+        super(parent);
+        maybeForceBuilderInitialization();
+      }
+      private void maybeForceBuilderInitialization() {
+        if (com.google.protobuf.GeneratedMessage
+                .alwaysUseFieldBuilders) {
+          getSignedContentFieldBuilder();
+        }
+      }
+      @java.lang.Override
+      public Builder clear() {
+        super.clear();
+        bitField0_ = 0;
+        participantId_ = "";
+        signedContent_ = null;
+        if (signedContentBuilder_ != null) {
+          signedContentBuilder_.dispose();
+          signedContentBuilder_ = null;
+        }
+        return this;
+      }
+
+      @java.lang.Override
+      public com.google.protobuf.Descriptors.Descriptor
+          getDescriptorForType() {
+        return Diadoc.Api.Proto.Events.DiadocMessage_PostApiProtos.internal_static_Diadoc_Api_Proto_Events_RevocationRequestContentToPost_descriptor;
+      }
+
+      @java.lang.Override
+      public Diadoc.Api.Proto.Events.DiadocMessage_PostApiProtos.RevocationRequestContentToPost getDefaultInstanceForType() {
+        return Diadoc.Api.Proto.Events.DiadocMessage_PostApiProtos.RevocationRequestContentToPost.getDefaultInstance();
+      }
+
+      @java.lang.Override
+      public Diadoc.Api.Proto.Events.DiadocMessage_PostApiProtos.RevocationRequestContentToPost build() {
+        Diadoc.Api.Proto.Events.DiadocMessage_PostApiProtos.RevocationRequestContentToPost result = buildPartial();
+        if (!result.isInitialized()) {
+          throw newUninitializedMessageException(result);
+        }
+        return result;
+      }
+
+      @java.lang.Override
+      public Diadoc.Api.Proto.Events.DiadocMessage_PostApiProtos.RevocationRequestContentToPost buildPartial() {
+        Diadoc.Api.Proto.Events.DiadocMessage_PostApiProtos.RevocationRequestContentToPost result = new Diadoc.Api.Proto.Events.DiadocMessage_PostApiProtos.RevocationRequestContentToPost(this);
+        if (bitField0_ != 0) { buildPartial0(result); }
+        onBuilt();
+        return result;
+      }
+
+      private void buildPartial0(Diadoc.Api.Proto.Events.DiadocMessage_PostApiProtos.RevocationRequestContentToPost result) {
+        int from_bitField0_ = bitField0_;
+        int to_bitField0_ = 0;
+        if (((from_bitField0_ & 0x00000001) != 0)) {
+          result.participantId_ = participantId_;
+          to_bitField0_ |= 0x00000001;
+        }
+        if (((from_bitField0_ & 0x00000002) != 0)) {
+          result.signedContent_ = signedContentBuilder_ == null
+              ? signedContent_
+              : signedContentBuilder_.build();
+          to_bitField0_ |= 0x00000002;
+        }
+        result.bitField0_ |= to_bitField0_;
+      }
+
+      @java.lang.Override
+      public Builder mergeFrom(com.google.protobuf.Message other) {
+        if (other instanceof Diadoc.Api.Proto.Events.DiadocMessage_PostApiProtos.RevocationRequestContentToPost) {
+          return mergeFrom((Diadoc.Api.Proto.Events.DiadocMessage_PostApiProtos.RevocationRequestContentToPost)other);
+        } else {
+          super.mergeFrom(other);
+          return this;
+        }
+      }
+
+      public Builder mergeFrom(Diadoc.Api.Proto.Events.DiadocMessage_PostApiProtos.RevocationRequestContentToPost other) {
+        if (other == Diadoc.Api.Proto.Events.DiadocMessage_PostApiProtos.RevocationRequestContentToPost.getDefaultInstance()) return this;
+        if (other.hasParticipantId()) {
+          participantId_ = other.participantId_;
+          bitField0_ |= 0x00000001;
+          onChanged();
+        }
+        if (other.hasSignedContent()) {
+          mergeSignedContent(other.getSignedContent());
+        }
+        this.mergeUnknownFields(other.getUnknownFields());
+        onChanged();
+        return this;
+      }
+
+      @java.lang.Override
+      public final boolean isInitialized() {
+        if (!hasParticipantId()) {
+          return false;
+        }
+        if (!hasSignedContent()) {
+          return false;
+        }
+        if (!getSignedContent().isInitialized()) {
+          return false;
+        }
+        return true;
+      }
+
+      @java.lang.Override
+      public Builder mergeFrom(
+          com.google.protobuf.CodedInputStream input,
+          com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+          throws java.io.IOException {
+        if (extensionRegistry == null) {
+          throw new java.lang.NullPointerException();
+        }
+        try {
+          boolean done = false;
+          while (!done) {
+            int tag = input.readTag();
+            switch (tag) {
+              case 0:
+                done = true;
+                break;
+              case 10: {
+                participantId_ = input.readBytes();
+                bitField0_ |= 0x00000001;
+                break;
+              } // case 10
+              case 18: {
+                input.readMessage(
+                    getSignedContentFieldBuilder().getBuilder(),
+                    extensionRegistry);
+                bitField0_ |= 0x00000002;
+                break;
+              } // case 18
+              default: {
+                if (!super.parseUnknownField(input, extensionRegistry, tag)) {
+                  done = true; // was an endgroup tag
+                }
+                break;
+              } // default:
+            } // switch (tag)
+          } // while (!done)
+        } catch (com.google.protobuf.InvalidProtocolBufferException e) {
+          throw e.unwrapIOException();
+        } finally {
+          onChanged();
+        } // finally
+        return this;
+      }
+      private int bitField0_;
+
+      private java.lang.Object participantId_ = "";
+      /**
+       * <code>required string ParticipantId = 1;</code>
+       * @return Whether the participantId field is set.
+       */
+      public boolean hasParticipantId() {
+        return ((bitField0_ & 0x00000001) != 0);
+      }
+      /**
+       * <code>required string ParticipantId = 1;</code>
+       * @return The participantId.
+       */
+      public java.lang.String getParticipantId() {
+        java.lang.Object ref = participantId_;
+        if (!(ref instanceof java.lang.String)) {
+          com.google.protobuf.ByteString bs =
+              (com.google.protobuf.ByteString) ref;
+          java.lang.String s = bs.toStringUtf8();
+          if (bs.isValidUtf8()) {
+            participantId_ = s;
+          }
+          return s;
+        } else {
+          return (java.lang.String) ref;
+        }
+      }
+      /**
+       * <code>required string ParticipantId = 1;</code>
+       * @return The bytes for participantId.
+       */
+      public com.google.protobuf.ByteString
+          getParticipantIdBytes() {
+        java.lang.Object ref = participantId_;
+        if (ref instanceof String) {
+          com.google.protobuf.ByteString b = 
+              com.google.protobuf.ByteString.copyFromUtf8(
+                  (java.lang.String) ref);
+          participantId_ = b;
+          return b;
+        } else {
+          return (com.google.protobuf.ByteString) ref;
+        }
+      }
+      /**
+       * <code>required string ParticipantId = 1;</code>
+       * @param value The participantId to set.
+       * @return This builder for chaining.
+       */
+      public Builder setParticipantId(
+          java.lang.String value) {
+        if (value == null) { throw new NullPointerException(); }
+        participantId_ = value;
+        bitField0_ |= 0x00000001;
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>required string ParticipantId = 1;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearParticipantId() {
+        participantId_ = getDefaultInstance().getParticipantId();
+        bitField0_ = (bitField0_ & ~0x00000001);
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>required string ParticipantId = 1;</code>
+       * @param value The bytes for participantId to set.
+       * @return This builder for chaining.
+       */
+      public Builder setParticipantIdBytes(
+          com.google.protobuf.ByteString value) {
+        if (value == null) { throw new NullPointerException(); }
+        participantId_ = value;
         bitField0_ |= 0x00000001;
         onChanged();
         return this;
@@ -105489,133 +106754,23 @@ public final class DiadocMessage_PostApiProtos {
         return signedContentBuilder_;
       }
 
-      private com.google.protobuf.LazyStringArrayList labels_ =
-          com.google.protobuf.LazyStringArrayList.emptyList();
-      private void ensureLabelsIsMutable() {
-        if (!labels_.isModifiable()) {
-          labels_ = new com.google.protobuf.LazyStringArrayList(labels_);
-        }
-        bitField0_ |= 0x00000004;
-      }
-      /**
-       * <code>repeated string Labels = 3;</code>
-       * @return A list containing the labels.
-       */
-      public com.google.protobuf.ProtocolStringList
-          getLabelsList() {
-        labels_.makeImmutable();
-        return labels_;
-      }
-      /**
-       * <code>repeated string Labels = 3;</code>
-       * @return The count of labels.
-       */
-      public int getLabelsCount() {
-        return labels_.size();
-      }
-      /**
-       * <code>repeated string Labels = 3;</code>
-       * @param index The index of the element to return.
-       * @return The labels at the given index.
-       */
-      public java.lang.String getLabels(int index) {
-        return labels_.get(index);
-      }
-      /**
-       * <code>repeated string Labels = 3;</code>
-       * @param index The index of the value to return.
-       * @return The bytes of the labels at the given index.
-       */
-      public com.google.protobuf.ByteString
-          getLabelsBytes(int index) {
-        return labels_.getByteString(index);
-      }
-      /**
-       * <code>repeated string Labels = 3;</code>
-       * @param index The index to set the value at.
-       * @param value The labels to set.
-       * @return This builder for chaining.
-       */
-      public Builder setLabels(
-          int index, java.lang.String value) {
-        if (value == null) { throw new NullPointerException(); }
-        ensureLabelsIsMutable();
-        labels_.set(index, value);
-        bitField0_ |= 0x00000004;
-        onChanged();
-        return this;
-      }
-      /**
-       * <code>repeated string Labels = 3;</code>
-       * @param value The labels to add.
-       * @return This builder for chaining.
-       */
-      public Builder addLabels(
-          java.lang.String value) {
-        if (value == null) { throw new NullPointerException(); }
-        ensureLabelsIsMutable();
-        labels_.add(value);
-        bitField0_ |= 0x00000004;
-        onChanged();
-        return this;
-      }
-      /**
-       * <code>repeated string Labels = 3;</code>
-       * @param values The labels to add.
-       * @return This builder for chaining.
-       */
-      public Builder addAllLabels(
-          java.lang.Iterable<java.lang.String> values) {
-        ensureLabelsIsMutable();
-        com.google.protobuf.AbstractMessageLite.Builder.addAll(
-            values, labels_);
-        bitField0_ |= 0x00000004;
-        onChanged();
-        return this;
-      }
-      /**
-       * <code>repeated string Labels = 3;</code>
-       * @return This builder for chaining.
-       */
-      public Builder clearLabels() {
-        labels_ =
-          com.google.protobuf.LazyStringArrayList.emptyList();
-        bitField0_ = (bitField0_ & ~0x00000004);;
-        onChanged();
-        return this;
-      }
-      /**
-       * <code>repeated string Labels = 3;</code>
-       * @param value The bytes of the labels to add.
-       * @return This builder for chaining.
-       */
-      public Builder addLabelsBytes(
-          com.google.protobuf.ByteString value) {
-        if (value == null) { throw new NullPointerException(); }
-        ensureLabelsIsMutable();
-        labels_.add(value);
-        bitField0_ |= 0x00000004;
-        onChanged();
-        return this;
-      }
-
-      // @@protoc_insertion_point(builder_scope:Diadoc.Api.Proto.Events.RevocationRequestAttachment)
+      // @@protoc_insertion_point(builder_scope:Diadoc.Api.Proto.Events.RevocationRequestContentToPost)
     }
 
-    // @@protoc_insertion_point(class_scope:Diadoc.Api.Proto.Events.RevocationRequestAttachment)
-    private static final Diadoc.Api.Proto.Events.DiadocMessage_PostApiProtos.RevocationRequestAttachment DEFAULT_INSTANCE;
+    // @@protoc_insertion_point(class_scope:Diadoc.Api.Proto.Events.RevocationRequestContentToPost)
+    private static final Diadoc.Api.Proto.Events.DiadocMessage_PostApiProtos.RevocationRequestContentToPost DEFAULT_INSTANCE;
     static {
-      DEFAULT_INSTANCE = new Diadoc.Api.Proto.Events.DiadocMessage_PostApiProtos.RevocationRequestAttachment();
+      DEFAULT_INSTANCE = new Diadoc.Api.Proto.Events.DiadocMessage_PostApiProtos.RevocationRequestContentToPost();
     }
 
-    public static Diadoc.Api.Proto.Events.DiadocMessage_PostApiProtos.RevocationRequestAttachment getDefaultInstance() {
+    public static Diadoc.Api.Proto.Events.DiadocMessage_PostApiProtos.RevocationRequestContentToPost getDefaultInstance() {
       return DEFAULT_INSTANCE;
     }
 
-    private static final com.google.protobuf.Parser<RevocationRequestAttachment>
-        PARSER = new com.google.protobuf.AbstractParser<RevocationRequestAttachment>() {
+    private static final com.google.protobuf.Parser<RevocationRequestContentToPost>
+        PARSER = new com.google.protobuf.AbstractParser<RevocationRequestContentToPost>() {
       @java.lang.Override
-      public RevocationRequestAttachment parsePartialFrom(
+      public RevocationRequestContentToPost parsePartialFrom(
           com.google.protobuf.CodedInputStream input,
           com.google.protobuf.ExtensionRegistryLite extensionRegistry)
           throws com.google.protobuf.InvalidProtocolBufferException {
@@ -105634,17 +106789,17 @@ public final class DiadocMessage_PostApiProtos {
       }
     };
 
-    public static com.google.protobuf.Parser<RevocationRequestAttachment> parser() {
+    public static com.google.protobuf.Parser<RevocationRequestContentToPost> parser() {
       return PARSER;
     }
 
     @java.lang.Override
-    public com.google.protobuf.Parser<RevocationRequestAttachment> getParserForType() {
+    public com.google.protobuf.Parser<RevocationRequestContentToPost> getParserForType() {
       return PARSER;
     }
 
     @java.lang.Override
-    public Diadoc.Api.Proto.Events.DiadocMessage_PostApiProtos.RevocationRequestAttachment getDefaultInstanceForType() {
+    public Diadoc.Api.Proto.Events.DiadocMessage_PostApiProtos.RevocationRequestContentToPost getDefaultInstanceForType() {
       return DEFAULT_INSTANCE;
     }
 
@@ -122553,6 +123708,11 @@ public final class DiadocMessage_PostApiProtos {
     com.google.protobuf.GeneratedMessage.FieldAccessorTable
       internal_static_Diadoc_Api_Proto_Events_RevocationRequestAttachment_fieldAccessorTable;
   private static final com.google.protobuf.Descriptors.Descriptor
+    internal_static_Diadoc_Api_Proto_Events_RevocationRequestContentToPost_descriptor;
+  private static final 
+    com.google.protobuf.GeneratedMessage.FieldAccessorTable
+      internal_static_Diadoc_Api_Proto_Events_RevocationRequestContentToPost_fieldAccessorTable;
+  private static final com.google.protobuf.Descriptors.Descriptor
     internal_static_Diadoc_Api_Proto_Events_XmlSignatureRejectionAttachment_descriptor;
   private static final 
     com.google.protobuf.GeneratedMessage.FieldAccessorTable
@@ -123065,69 +124225,74 @@ public final class DiadocMessage_PostApiProtos {
       "roto.Events.DocumentPatchedContent\"y\n\rMe" +
       "ssageToSend\022\r\n\005BoxId\030\001 \002(\t\022\021\n\tMessageId\030" +
       "\002 \002(\t\022F\n\022DocumentSignatures\030\003 \003(\0132*.Diad" +
-      "oc.Api.Proto.Events.DocumentSignature\"\204\001" +
+      "oc.Api.Proto.Events.DocumentSignature\"\317\001" +
       "\n\033RevocationRequestAttachment\022\026\n\016ParentE" +
-      "ntityId\030\001 \002(\t\022=\n\rSignedContent\030\002 \002(\0132&.D" +
+      "ntityId\030\001 \002(\t\022=\n\rSignedContent\030\002 \001(\0132&.D" +
       "iadoc.Api.Proto.Events.SignedContent\022\016\n\006" +
-      "Labels\030\003 \003(\t\"\210\001\n\037XmlSignatureRejectionAt" +
-      "tachment\022\026\n\016ParentEntityId\030\001 \002(\t\022=\n\rSign" +
-      "edContent\030\002 \002(\0132&.Diadoc.Api.Proto.Event" +
-      "s.SignedContent\022\016\n\006Labels\030\003 \003(\t\"\221\001\n\031Roam" +
-      "ingNotificationToPost\022\r\n\005BoxId\030\001 \002(\t\022\017\n\007" +
-      "EventId\030\002 \002(\t\022\017\n\007Success\030\003 \002(\010\022\023\n\013Descri" +
-      "ption\030\004 \001(\t\022\021\n\tMessageId\030\005 \001(\t\022\033\n\023Notifi" +
-      "ableEntityIds\030\006 \003(\t\"\213\001\n\017CustomDataPatch\022" +
-      "\026\n\016ParentEntityId\030\001 \002(\t\022D\n\tOperation\030\002 \002" +
-      "(\01621.Diadoc.Api.Proto.Events.CustomDataP" +
-      "atchOperation\022\013\n\003Key\030\003 \002(\t\022\r\n\005Value\030\004 \001(" +
-      "\t\"\254\001\n\031EditDocumentPacketCommand\022\022\n\nDocum" +
-      "entId\030\001 \002(\t\022:\n\024AddDocumentsToPacket\030\002 \003(" +
-      "\0132\034.Diadoc.Api.Proto.DocumentId\022?\n\031Remov" +
-      "eDocumentsFromPacket\030\003 \003(\0132\034.Diadoc.Api." +
-      "Proto.DocumentId\"d\n\026ResolutionRouteRemov" +
-      "al\022\026\n\016ParentEntityId\030\001 \002(\t\022\017\n\007RouteId\030\002 " +
-      "\002(\t\022\021\n\007Comment\030\003 \001(\t:\000\022\016\n\006Labels\030\004 \003(\t\"\225" +
-      "\003\n\016TemplateToPost\022\021\n\tFromBoxId\030\001 \002(\t\022\017\n\007" +
-      "ToBoxId\030\002 \002(\t\022\030\n\020MessageFromBoxId\030\003 \002(\t\022" +
-      "\026\n\016MessageToBoxId\030\004 \001(\t\022\035\n\025MessageToDepa" +
-      "rtmentId\030\005 \001(\t\022P\n\023DocumentAttachments\030\006 " +
-      "\003(\01323.Diadoc.Api.Proto.Events.TemplateDo" +
-      "cumentAttachment\0222\n\010LockMode\030\007 \001(\0162\032.Dia" +
-      "doc.Api.Proto.LockMode:\004None\022\030\n\020FromDepa" +
-      "rtmentId\030\010 \001(\t\022\026\n\016ToDepartmentId\030\t \001(\t\022\031" +
-      "\n\021MessageProxyBoxId\030\n \001(\t\022 \n\030MessageProx" +
-      "yDepartmentId\030\013 \001(\t\022\031\n\nIsReusable\030\014 \001(\010:" +
-      "\005false\"\313\004\n\032TemplateDocumentAttachment\022A\n" +
-      "\017UnsignedContent\030\001 \002(\0132(.Diadoc.Api.Prot" +
-      "o.Events.UnsignedContent\022\017\n\007Comment\030\002 \001(" +
-      "\t\022\023\n\013TypeNamedId\030\003 \002(\t\022\020\n\010Function\030\004 \001(\t" +
-      "\022\017\n\007Version\030\005 \001(\t\0227\n\010Metadata\030\006 \003(\0132%.Di" +
-      "adoc.Api.Proto.Events.MetadataItem\022\022\n\nWo" +
-      "rkflowId\030\007 \001(\005\022\030\n\020CustomDocumentId\030\010 \001(\t" +
-      "\022\030\n\020EditingSettingId\030\t \001(\t\022%\n\026NeedRecipi" +
-      "entSignature\030\n \001(\010:\005false\022S\n\030PredefinedR" +
-      "ecipientTitle\030\013 \001(\01321.Diadoc.Api.Proto.E" +
-      "vents.PredefinedRecipientTitle\022\036\n\017Refusa" +
-      "lDisabled\030\014 \001(\010:\005false\0224\n\nCustomData\030\r \003" +
-      "(\0132 .Diadoc.Api.Proto.CustomDataItem\022N\n\020" +
-      "ParticipantRoles\030\016 \003(\01324.Diadoc.Api.Prot" +
-      "o.Events.DocumentParticipantRoleInfo\"[\n\023" +
-      "TemplatePatchToPost\022D\n\010Refusals\030\001 \003(\01322." +
-      "Diadoc.Api.Proto.Events.TemplateRefusalA" +
-      "ttachment\"P\n\031TemplateRefusalAttachment\022\022" +
-      "\n\nDocumentId\030\001 \002(\t\022\017\n\007Comment\030\002 \001(\t\022\016\n\006L" +
-      "abels\030\003 \003(\t\"]\n\030PredefinedRecipientTitle\022" +
-      "A\n\017UnsignedContent\030\001 \002(\0132(.Diadoc.Api.Pr" +
-      "oto.Events.UnsignedContent\"7\n\017UnsignedCo" +
-      "ntent\022\017\n\007Content\030\001 \001(\014\022\023\n\013NameOnShelf\030\002 " +
-      "\001(\t\"\223\001\n\034TemplateTransformationToPost\022\r\n\005" +
-      "BoxId\030\001 \002(\t\022\022\n\nTemplateId\030\002 \002(\t\022P\n\027Docum" +
-      "entTransformations\030\003 \003(\0132/.Diadoc.Api.Pr" +
-      "oto.Events.DocumentTransformation\"F\n\026Doc" +
-      "umentTransformation\022\022\n\nDocumentId\030\001 \002(\t\022" +
-      "\030\n\020CustomDocumentId\030\002 \001(\t*/\n\030CustomDataP" +
-      "atchOperation\022\007\n\003Set\020\000\022\n\n\006Remove\020\001B\035B\033Di" +
-      "adocMessage_PostApiProtos"
+      "Labels\030\003 \003(\t\022I\n\010Contents\030\004 \003(\01327.Diadoc." +
+      "Api.Proto.Events.RevocationRequestConten" +
+      "tToPost\"v\n\036RevocationRequestContentToPos" +
+      "t\022\025\n\rParticipantId\030\001 \002(\t\022=\n\rSignedConten" +
+      "t\030\002 \002(\0132&.Diadoc.Api.Proto.Events.Signed" +
+      "Content\"\210\001\n\037XmlSignatureRejectionAttachm" +
+      "ent\022\026\n\016ParentEntityId\030\001 \002(\t\022=\n\rSignedCon" +
+      "tent\030\002 \002(\0132&.Diadoc.Api.Proto.Events.Sig" +
+      "nedContent\022\016\n\006Labels\030\003 \003(\t\"\221\001\n\031RoamingNo" +
+      "tificationToPost\022\r\n\005BoxId\030\001 \002(\t\022\017\n\007Event" +
+      "Id\030\002 \002(\t\022\017\n\007Success\030\003 \002(\010\022\023\n\013Description" +
+      "\030\004 \001(\t\022\021\n\tMessageId\030\005 \001(\t\022\033\n\023NotifiableE" +
+      "ntityIds\030\006 \003(\t\"\213\001\n\017CustomDataPatch\022\026\n\016Pa" +
+      "rentEntityId\030\001 \002(\t\022D\n\tOperation\030\002 \002(\01621." +
+      "Diadoc.Api.Proto.Events.CustomDataPatchO" +
+      "peration\022\013\n\003Key\030\003 \002(\t\022\r\n\005Value\030\004 \001(\t\"\254\001\n" +
+      "\031EditDocumentPacketCommand\022\022\n\nDocumentId" +
+      "\030\001 \002(\t\022:\n\024AddDocumentsToPacket\030\002 \003(\0132\034.D" +
+      "iadoc.Api.Proto.DocumentId\022?\n\031RemoveDocu" +
+      "mentsFromPacket\030\003 \003(\0132\034.Diadoc.Api.Proto" +
+      ".DocumentId\"d\n\026ResolutionRouteRemoval\022\026\n" +
+      "\016ParentEntityId\030\001 \002(\t\022\017\n\007RouteId\030\002 \002(\t\022\021" +
+      "\n\007Comment\030\003 \001(\t:\000\022\016\n\006Labels\030\004 \003(\t\"\225\003\n\016Te" +
+      "mplateToPost\022\021\n\tFromBoxId\030\001 \002(\t\022\017\n\007ToBox" +
+      "Id\030\002 \002(\t\022\030\n\020MessageFromBoxId\030\003 \002(\t\022\026\n\016Me" +
+      "ssageToBoxId\030\004 \001(\t\022\035\n\025MessageToDepartmen" +
+      "tId\030\005 \001(\t\022P\n\023DocumentAttachments\030\006 \003(\01323" +
+      ".Diadoc.Api.Proto.Events.TemplateDocumen" +
+      "tAttachment\0222\n\010LockMode\030\007 \001(\0162\032.Diadoc.A" +
+      "pi.Proto.LockMode:\004None\022\030\n\020FromDepartmen" +
+      "tId\030\010 \001(\t\022\026\n\016ToDepartmentId\030\t \001(\t\022\031\n\021Mes" +
+      "sageProxyBoxId\030\n \001(\t\022 \n\030MessageProxyDepa" +
+      "rtmentId\030\013 \001(\t\022\031\n\nIsReusable\030\014 \001(\010:\005fals" +
+      "e\"\313\004\n\032TemplateDocumentAttachment\022A\n\017Unsi" +
+      "gnedContent\030\001 \002(\0132(.Diadoc.Api.Proto.Eve" +
+      "nts.UnsignedContent\022\017\n\007Comment\030\002 \001(\t\022\023\n\013" +
+      "TypeNamedId\030\003 \002(\t\022\020\n\010Function\030\004 \001(\t\022\017\n\007V" +
+      "ersion\030\005 \001(\t\0227\n\010Metadata\030\006 \003(\0132%.Diadoc." +
+      "Api.Proto.Events.MetadataItem\022\022\n\nWorkflo" +
+      "wId\030\007 \001(\005\022\030\n\020CustomDocumentId\030\010 \001(\t\022\030\n\020E" +
+      "ditingSettingId\030\t \001(\t\022%\n\026NeedRecipientSi" +
+      "gnature\030\n \001(\010:\005false\022S\n\030PredefinedRecipi" +
+      "entTitle\030\013 \001(\01321.Diadoc.Api.Proto.Events" +
+      ".PredefinedRecipientTitle\022\036\n\017RefusalDisa" +
+      "bled\030\014 \001(\010:\005false\0224\n\nCustomData\030\r \003(\0132 ." +
+      "Diadoc.Api.Proto.CustomDataItem\022N\n\020Parti" +
+      "cipantRoles\030\016 \003(\01324.Diadoc.Api.Proto.Eve" +
+      "nts.DocumentParticipantRoleInfo\"[\n\023Templ" +
+      "atePatchToPost\022D\n\010Refusals\030\001 \003(\01322.Diado" +
+      "c.Api.Proto.Events.TemplateRefusalAttach" +
+      "ment\"P\n\031TemplateRefusalAttachment\022\022\n\nDoc" +
+      "umentId\030\001 \002(\t\022\017\n\007Comment\030\002 \001(\t\022\016\n\006Labels" +
+      "\030\003 \003(\t\"]\n\030PredefinedRecipientTitle\022A\n\017Un" +
+      "signedContent\030\001 \002(\0132(.Diadoc.Api.Proto.E" +
+      "vents.UnsignedContent\"7\n\017UnsignedContent" +
+      "\022\017\n\007Content\030\001 \001(\014\022\023\n\013NameOnShelf\030\002 \001(\t\"\223" +
+      "\001\n\034TemplateTransformationToPost\022\r\n\005BoxId" +
+      "\030\001 \002(\t\022\022\n\nTemplateId\030\002 \002(\t\022P\n\027DocumentTr" +
+      "ansformations\030\003 \003(\0132/.Diadoc.Api.Proto.E" +
+      "vents.DocumentTransformation\"F\n\026Document" +
+      "Transformation\022\022\n\nDocumentId\030\001 \002(\t\022\030\n\020Cu" +
+      "stomDocumentId\030\002 \001(\t*/\n\030CustomDataPatchO" +
+      "peration\022\007\n\003Set\020\000\022\n\n\006Remove\020\001B\035B\033DiadocM" +
+      "essage_PostApiProtos"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor
       .internalBuildGeneratedFileFrom(descriptorData,
@@ -123445,81 +124610,87 @@ public final class DiadocMessage_PostApiProtos {
     internal_static_Diadoc_Api_Proto_Events_RevocationRequestAttachment_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessage.FieldAccessorTable(
         internal_static_Diadoc_Api_Proto_Events_RevocationRequestAttachment_descriptor,
-        new java.lang.String[] { "ParentEntityId", "SignedContent", "Labels", });
-    internal_static_Diadoc_Api_Proto_Events_XmlSignatureRejectionAttachment_descriptor =
+        new java.lang.String[] { "ParentEntityId", "SignedContent", "Labels", "Contents", });
+    internal_static_Diadoc_Api_Proto_Events_RevocationRequestContentToPost_descriptor =
       getDescriptor().getMessageTypes().get(50);
+    internal_static_Diadoc_Api_Proto_Events_RevocationRequestContentToPost_fieldAccessorTable = new
+      com.google.protobuf.GeneratedMessage.FieldAccessorTable(
+        internal_static_Diadoc_Api_Proto_Events_RevocationRequestContentToPost_descriptor,
+        new java.lang.String[] { "ParticipantId", "SignedContent", });
+    internal_static_Diadoc_Api_Proto_Events_XmlSignatureRejectionAttachment_descriptor =
+      getDescriptor().getMessageTypes().get(51);
     internal_static_Diadoc_Api_Proto_Events_XmlSignatureRejectionAttachment_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessage.FieldAccessorTable(
         internal_static_Diadoc_Api_Proto_Events_XmlSignatureRejectionAttachment_descriptor,
         new java.lang.String[] { "ParentEntityId", "SignedContent", "Labels", });
     internal_static_Diadoc_Api_Proto_Events_RoamingNotificationToPost_descriptor =
-      getDescriptor().getMessageTypes().get(51);
+      getDescriptor().getMessageTypes().get(52);
     internal_static_Diadoc_Api_Proto_Events_RoamingNotificationToPost_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessage.FieldAccessorTable(
         internal_static_Diadoc_Api_Proto_Events_RoamingNotificationToPost_descriptor,
         new java.lang.String[] { "BoxId", "EventId", "Success", "Description", "MessageId", "NotifiableEntityIds", });
     internal_static_Diadoc_Api_Proto_Events_CustomDataPatch_descriptor =
-      getDescriptor().getMessageTypes().get(52);
+      getDescriptor().getMessageTypes().get(53);
     internal_static_Diadoc_Api_Proto_Events_CustomDataPatch_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessage.FieldAccessorTable(
         internal_static_Diadoc_Api_Proto_Events_CustomDataPatch_descriptor,
         new java.lang.String[] { "ParentEntityId", "Operation", "Key", "Value", });
     internal_static_Diadoc_Api_Proto_Events_EditDocumentPacketCommand_descriptor =
-      getDescriptor().getMessageTypes().get(53);
+      getDescriptor().getMessageTypes().get(54);
     internal_static_Diadoc_Api_Proto_Events_EditDocumentPacketCommand_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessage.FieldAccessorTable(
         internal_static_Diadoc_Api_Proto_Events_EditDocumentPacketCommand_descriptor,
         new java.lang.String[] { "DocumentId", "AddDocumentsToPacket", "RemoveDocumentsFromPacket", });
     internal_static_Diadoc_Api_Proto_Events_ResolutionRouteRemoval_descriptor =
-      getDescriptor().getMessageTypes().get(54);
+      getDescriptor().getMessageTypes().get(55);
     internal_static_Diadoc_Api_Proto_Events_ResolutionRouteRemoval_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessage.FieldAccessorTable(
         internal_static_Diadoc_Api_Proto_Events_ResolutionRouteRemoval_descriptor,
         new java.lang.String[] { "ParentEntityId", "RouteId", "Comment", "Labels", });
     internal_static_Diadoc_Api_Proto_Events_TemplateToPost_descriptor =
-      getDescriptor().getMessageTypes().get(55);
+      getDescriptor().getMessageTypes().get(56);
     internal_static_Diadoc_Api_Proto_Events_TemplateToPost_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessage.FieldAccessorTable(
         internal_static_Diadoc_Api_Proto_Events_TemplateToPost_descriptor,
         new java.lang.String[] { "FromBoxId", "ToBoxId", "MessageFromBoxId", "MessageToBoxId", "MessageToDepartmentId", "DocumentAttachments", "LockMode", "FromDepartmentId", "ToDepartmentId", "MessageProxyBoxId", "MessageProxyDepartmentId", "IsReusable", });
     internal_static_Diadoc_Api_Proto_Events_TemplateDocumentAttachment_descriptor =
-      getDescriptor().getMessageTypes().get(56);
+      getDescriptor().getMessageTypes().get(57);
     internal_static_Diadoc_Api_Proto_Events_TemplateDocumentAttachment_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessage.FieldAccessorTable(
         internal_static_Diadoc_Api_Proto_Events_TemplateDocumentAttachment_descriptor,
         new java.lang.String[] { "UnsignedContent", "Comment", "TypeNamedId", "Function", "Version", "Metadata", "WorkflowId", "CustomDocumentId", "EditingSettingId", "NeedRecipientSignature", "PredefinedRecipientTitle", "RefusalDisabled", "CustomData", "ParticipantRoles", });
     internal_static_Diadoc_Api_Proto_Events_TemplatePatchToPost_descriptor =
-      getDescriptor().getMessageTypes().get(57);
+      getDescriptor().getMessageTypes().get(58);
     internal_static_Diadoc_Api_Proto_Events_TemplatePatchToPost_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessage.FieldAccessorTable(
         internal_static_Diadoc_Api_Proto_Events_TemplatePatchToPost_descriptor,
         new java.lang.String[] { "Refusals", });
     internal_static_Diadoc_Api_Proto_Events_TemplateRefusalAttachment_descriptor =
-      getDescriptor().getMessageTypes().get(58);
+      getDescriptor().getMessageTypes().get(59);
     internal_static_Diadoc_Api_Proto_Events_TemplateRefusalAttachment_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessage.FieldAccessorTable(
         internal_static_Diadoc_Api_Proto_Events_TemplateRefusalAttachment_descriptor,
         new java.lang.String[] { "DocumentId", "Comment", "Labels", });
     internal_static_Diadoc_Api_Proto_Events_PredefinedRecipientTitle_descriptor =
-      getDescriptor().getMessageTypes().get(59);
+      getDescriptor().getMessageTypes().get(60);
     internal_static_Diadoc_Api_Proto_Events_PredefinedRecipientTitle_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessage.FieldAccessorTable(
         internal_static_Diadoc_Api_Proto_Events_PredefinedRecipientTitle_descriptor,
         new java.lang.String[] { "UnsignedContent", });
     internal_static_Diadoc_Api_Proto_Events_UnsignedContent_descriptor =
-      getDescriptor().getMessageTypes().get(60);
+      getDescriptor().getMessageTypes().get(61);
     internal_static_Diadoc_Api_Proto_Events_UnsignedContent_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessage.FieldAccessorTable(
         internal_static_Diadoc_Api_Proto_Events_UnsignedContent_descriptor,
         new java.lang.String[] { "Content", "NameOnShelf", });
     internal_static_Diadoc_Api_Proto_Events_TemplateTransformationToPost_descriptor =
-      getDescriptor().getMessageTypes().get(61);
+      getDescriptor().getMessageTypes().get(62);
     internal_static_Diadoc_Api_Proto_Events_TemplateTransformationToPost_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessage.FieldAccessorTable(
         internal_static_Diadoc_Api_Proto_Events_TemplateTransformationToPost_descriptor,
         new java.lang.String[] { "BoxId", "TemplateId", "DocumentTransformations", });
     internal_static_Diadoc_Api_Proto_Events_DocumentTransformation_descriptor =
-      getDescriptor().getMessageTypes().get(62);
+      getDescriptor().getMessageTypes().get(63);
     internal_static_Diadoc_Api_Proto_Events_DocumentTransformation_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessage.FieldAccessorTable(
         internal_static_Diadoc_Api_Proto_Events_DocumentTransformation_descriptor,

@@ -45,6 +45,30 @@ public final class RevocationRequestInfoProtos {
      */
     com.google.protobuf.ByteString
         getInitiatorBoxIdBytes();
+
+    /**
+     * <code>repeated .Diadoc.Api.Proto.Documents.DocumentParticipantV2 TargetParticipants = 2;</code>
+     */
+    java.util.List<Diadoc.Api.Proto.Documents.DocumentParticipantV2Protos.DocumentParticipantV2> 
+        getTargetParticipantsList();
+    /**
+     * <code>repeated .Diadoc.Api.Proto.Documents.DocumentParticipantV2 TargetParticipants = 2;</code>
+     */
+    Diadoc.Api.Proto.Documents.DocumentParticipantV2Protos.DocumentParticipantV2 getTargetParticipants(int index);
+    /**
+     * <code>repeated .Diadoc.Api.Proto.Documents.DocumentParticipantV2 TargetParticipants = 2;</code>
+     */
+    int getTargetParticipantsCount();
+    /**
+     * <code>repeated .Diadoc.Api.Proto.Documents.DocumentParticipantV2 TargetParticipants = 2;</code>
+     */
+    java.util.List<? extends Diadoc.Api.Proto.Documents.DocumentParticipantV2Protos.DocumentParticipantV2OrBuilder> 
+        getTargetParticipantsOrBuilderList();
+    /**
+     * <code>repeated .Diadoc.Api.Proto.Documents.DocumentParticipantV2 TargetParticipants = 2;</code>
+     */
+    Diadoc.Api.Proto.Documents.DocumentParticipantV2Protos.DocumentParticipantV2OrBuilder getTargetParticipantsOrBuilder(
+        int index);
   }
   /**
    * Protobuf type {@code Diadoc.Api.Proto.Events.RevocationRequestInfo}
@@ -69,6 +93,7 @@ public final class RevocationRequestInfoProtos {
     }
     private RevocationRequestInfo() {
       initiatorBoxId_ = "";
+      targetParticipants_ = java.util.Collections.emptyList();
     }
 
     public static final com.google.protobuf.Descriptors.Descriptor
@@ -134,6 +159,47 @@ public final class RevocationRequestInfoProtos {
       }
     }
 
+    public static final int TARGETPARTICIPANTS_FIELD_NUMBER = 2;
+    @SuppressWarnings("serial")
+    private java.util.List<Diadoc.Api.Proto.Documents.DocumentParticipantV2Protos.DocumentParticipantV2> targetParticipants_;
+    /**
+     * <code>repeated .Diadoc.Api.Proto.Documents.DocumentParticipantV2 TargetParticipants = 2;</code>
+     */
+    @java.lang.Override
+    public java.util.List<Diadoc.Api.Proto.Documents.DocumentParticipantV2Protos.DocumentParticipantV2> getTargetParticipantsList() {
+      return targetParticipants_;
+    }
+    /**
+     * <code>repeated .Diadoc.Api.Proto.Documents.DocumentParticipantV2 TargetParticipants = 2;</code>
+     */
+    @java.lang.Override
+    public java.util.List<? extends Diadoc.Api.Proto.Documents.DocumentParticipantV2Protos.DocumentParticipantV2OrBuilder> 
+        getTargetParticipantsOrBuilderList() {
+      return targetParticipants_;
+    }
+    /**
+     * <code>repeated .Diadoc.Api.Proto.Documents.DocumentParticipantV2 TargetParticipants = 2;</code>
+     */
+    @java.lang.Override
+    public int getTargetParticipantsCount() {
+      return targetParticipants_.size();
+    }
+    /**
+     * <code>repeated .Diadoc.Api.Proto.Documents.DocumentParticipantV2 TargetParticipants = 2;</code>
+     */
+    @java.lang.Override
+    public Diadoc.Api.Proto.Documents.DocumentParticipantV2Protos.DocumentParticipantV2 getTargetParticipants(int index) {
+      return targetParticipants_.get(index);
+    }
+    /**
+     * <code>repeated .Diadoc.Api.Proto.Documents.DocumentParticipantV2 TargetParticipants = 2;</code>
+     */
+    @java.lang.Override
+    public Diadoc.Api.Proto.Documents.DocumentParticipantV2Protos.DocumentParticipantV2OrBuilder getTargetParticipantsOrBuilder(
+        int index) {
+      return targetParticipants_.get(index);
+    }
+
     private byte memoizedIsInitialized = -1;
     @java.lang.Override
     public final boolean isInitialized() {
@@ -145,6 +211,12 @@ public final class RevocationRequestInfoProtos {
         memoizedIsInitialized = 0;
         return false;
       }
+      for (int i = 0; i < getTargetParticipantsCount(); i++) {
+        if (!getTargetParticipants(i).isInitialized()) {
+          memoizedIsInitialized = 0;
+          return false;
+        }
+      }
       memoizedIsInitialized = 1;
       return true;
     }
@@ -154,6 +226,9 @@ public final class RevocationRequestInfoProtos {
                         throws java.io.IOException {
       if (((bitField0_ & 0x00000001) != 0)) {
         com.google.protobuf.GeneratedMessage.writeString(output, 1, initiatorBoxId_);
+      }
+      for (int i = 0; i < targetParticipants_.size(); i++) {
+        output.writeMessage(2, targetParticipants_.get(i));
       }
       getUnknownFields().writeTo(output);
     }
@@ -166,6 +241,10 @@ public final class RevocationRequestInfoProtos {
       size = 0;
       if (((bitField0_ & 0x00000001) != 0)) {
         size += com.google.protobuf.GeneratedMessage.computeStringSize(1, initiatorBoxId_);
+      }
+      for (int i = 0; i < targetParticipants_.size(); i++) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeMessageSize(2, targetParticipants_.get(i));
       }
       size += getUnknownFields().getSerializedSize();
       memoizedSize = size;
@@ -187,6 +266,8 @@ public final class RevocationRequestInfoProtos {
         if (!getInitiatorBoxId()
             .equals(other.getInitiatorBoxId())) return false;
       }
+      if (!getTargetParticipantsList()
+          .equals(other.getTargetParticipantsList())) return false;
       if (!getUnknownFields().equals(other.getUnknownFields())) return false;
       return true;
     }
@@ -201,6 +282,10 @@ public final class RevocationRequestInfoProtos {
       if (hasInitiatorBoxId()) {
         hash = (37 * hash) + INITIATORBOXID_FIELD_NUMBER;
         hash = (53 * hash) + getInitiatorBoxId().hashCode();
+      }
+      if (getTargetParticipantsCount() > 0) {
+        hash = (37 * hash) + TARGETPARTICIPANTS_FIELD_NUMBER;
+        hash = (53 * hash) + getTargetParticipantsList().hashCode();
       }
       hash = (29 * hash) + getUnknownFields().hashCode();
       memoizedHashCode = hash;
@@ -334,6 +419,13 @@ public final class RevocationRequestInfoProtos {
         super.clear();
         bitField0_ = 0;
         initiatorBoxId_ = "";
+        if (targetParticipantsBuilder_ == null) {
+          targetParticipants_ = java.util.Collections.emptyList();
+        } else {
+          targetParticipants_ = null;
+          targetParticipantsBuilder_.clear();
+        }
+        bitField0_ = (bitField0_ & ~0x00000002);
         return this;
       }
 
@@ -360,9 +452,22 @@ public final class RevocationRequestInfoProtos {
       @java.lang.Override
       public Diadoc.Api.Proto.Events.RevocationRequestInfoProtos.RevocationRequestInfo buildPartial() {
         Diadoc.Api.Proto.Events.RevocationRequestInfoProtos.RevocationRequestInfo result = new Diadoc.Api.Proto.Events.RevocationRequestInfoProtos.RevocationRequestInfo(this);
+        buildPartialRepeatedFields(result);
         if (bitField0_ != 0) { buildPartial0(result); }
         onBuilt();
         return result;
+      }
+
+      private void buildPartialRepeatedFields(Diadoc.Api.Proto.Events.RevocationRequestInfoProtos.RevocationRequestInfo result) {
+        if (targetParticipantsBuilder_ == null) {
+          if (((bitField0_ & 0x00000002) != 0)) {
+            targetParticipants_ = java.util.Collections.unmodifiableList(targetParticipants_);
+            bitField0_ = (bitField0_ & ~0x00000002);
+          }
+          result.targetParticipants_ = targetParticipants_;
+        } else {
+          result.targetParticipants_ = targetParticipantsBuilder_.build();
+        }
       }
 
       private void buildPartial0(Diadoc.Api.Proto.Events.RevocationRequestInfoProtos.RevocationRequestInfo result) {
@@ -392,6 +497,32 @@ public final class RevocationRequestInfoProtos {
           bitField0_ |= 0x00000001;
           onChanged();
         }
+        if (targetParticipantsBuilder_ == null) {
+          if (!other.targetParticipants_.isEmpty()) {
+            if (targetParticipants_.isEmpty()) {
+              targetParticipants_ = other.targetParticipants_;
+              bitField0_ = (bitField0_ & ~0x00000002);
+            } else {
+              ensureTargetParticipantsIsMutable();
+              targetParticipants_.addAll(other.targetParticipants_);
+            }
+            onChanged();
+          }
+        } else {
+          if (!other.targetParticipants_.isEmpty()) {
+            if (targetParticipantsBuilder_.isEmpty()) {
+              targetParticipantsBuilder_.dispose();
+              targetParticipantsBuilder_ = null;
+              targetParticipants_ = other.targetParticipants_;
+              bitField0_ = (bitField0_ & ~0x00000002);
+              targetParticipantsBuilder_ = 
+                com.google.protobuf.GeneratedMessage.alwaysUseFieldBuilders ?
+                   getTargetParticipantsFieldBuilder() : null;
+            } else {
+              targetParticipantsBuilder_.addAllMessages(other.targetParticipants_);
+            }
+          }
+        }
         this.mergeUnknownFields(other.getUnknownFields());
         onChanged();
         return this;
@@ -401,6 +532,11 @@ public final class RevocationRequestInfoProtos {
       public final boolean isInitialized() {
         if (!hasInitiatorBoxId()) {
           return false;
+        }
+        for (int i = 0; i < getTargetParticipantsCount(); i++) {
+          if (!getTargetParticipants(i).isInitialized()) {
+            return false;
+          }
         }
         return true;
       }
@@ -426,6 +562,19 @@ public final class RevocationRequestInfoProtos {
                 bitField0_ |= 0x00000001;
                 break;
               } // case 10
+              case 18: {
+                Diadoc.Api.Proto.Documents.DocumentParticipantV2Protos.DocumentParticipantV2 m =
+                    input.readMessage(
+                        Diadoc.Api.Proto.Documents.DocumentParticipantV2Protos.DocumentParticipantV2.parser(),
+                        extensionRegistry);
+                if (targetParticipantsBuilder_ == null) {
+                  ensureTargetParticipantsIsMutable();
+                  targetParticipants_.add(m);
+                } else {
+                  targetParticipantsBuilder_.addMessage(m);
+                }
+                break;
+              } // case 18
               default: {
                 if (!super.parseUnknownField(input, extensionRegistry, tag)) {
                   done = true; // was an endgroup tag
@@ -523,6 +672,246 @@ public final class RevocationRequestInfoProtos {
         return this;
       }
 
+      private java.util.List<Diadoc.Api.Proto.Documents.DocumentParticipantV2Protos.DocumentParticipantV2> targetParticipants_ =
+        java.util.Collections.emptyList();
+      private void ensureTargetParticipantsIsMutable() {
+        if (!((bitField0_ & 0x00000002) != 0)) {
+          targetParticipants_ = new java.util.ArrayList<Diadoc.Api.Proto.Documents.DocumentParticipantV2Protos.DocumentParticipantV2>(targetParticipants_);
+          bitField0_ |= 0x00000002;
+         }
+      }
+
+      private com.google.protobuf.RepeatedFieldBuilder<
+          Diadoc.Api.Proto.Documents.DocumentParticipantV2Protos.DocumentParticipantV2, Diadoc.Api.Proto.Documents.DocumentParticipantV2Protos.DocumentParticipantV2.Builder, Diadoc.Api.Proto.Documents.DocumentParticipantV2Protos.DocumentParticipantV2OrBuilder> targetParticipantsBuilder_;
+
+      /**
+       * <code>repeated .Diadoc.Api.Proto.Documents.DocumentParticipantV2 TargetParticipants = 2;</code>
+       */
+      public java.util.List<Diadoc.Api.Proto.Documents.DocumentParticipantV2Protos.DocumentParticipantV2> getTargetParticipantsList() {
+        if (targetParticipantsBuilder_ == null) {
+          return java.util.Collections.unmodifiableList(targetParticipants_);
+        } else {
+          return targetParticipantsBuilder_.getMessageList();
+        }
+      }
+      /**
+       * <code>repeated .Diadoc.Api.Proto.Documents.DocumentParticipantV2 TargetParticipants = 2;</code>
+       */
+      public int getTargetParticipantsCount() {
+        if (targetParticipantsBuilder_ == null) {
+          return targetParticipants_.size();
+        } else {
+          return targetParticipantsBuilder_.getCount();
+        }
+      }
+      /**
+       * <code>repeated .Diadoc.Api.Proto.Documents.DocumentParticipantV2 TargetParticipants = 2;</code>
+       */
+      public Diadoc.Api.Proto.Documents.DocumentParticipantV2Protos.DocumentParticipantV2 getTargetParticipants(int index) {
+        if (targetParticipantsBuilder_ == null) {
+          return targetParticipants_.get(index);
+        } else {
+          return targetParticipantsBuilder_.getMessage(index);
+        }
+      }
+      /**
+       * <code>repeated .Diadoc.Api.Proto.Documents.DocumentParticipantV2 TargetParticipants = 2;</code>
+       */
+      public Builder setTargetParticipants(
+          int index, Diadoc.Api.Proto.Documents.DocumentParticipantV2Protos.DocumentParticipantV2 value) {
+        if (targetParticipantsBuilder_ == null) {
+          if (value == null) {
+            throw new NullPointerException();
+          }
+          ensureTargetParticipantsIsMutable();
+          targetParticipants_.set(index, value);
+          onChanged();
+        } else {
+          targetParticipantsBuilder_.setMessage(index, value);
+        }
+        return this;
+      }
+      /**
+       * <code>repeated .Diadoc.Api.Proto.Documents.DocumentParticipantV2 TargetParticipants = 2;</code>
+       */
+      public Builder setTargetParticipants(
+          int index, Diadoc.Api.Proto.Documents.DocumentParticipantV2Protos.DocumentParticipantV2.Builder builderForValue) {
+        if (targetParticipantsBuilder_ == null) {
+          ensureTargetParticipantsIsMutable();
+          targetParticipants_.set(index, builderForValue.build());
+          onChanged();
+        } else {
+          targetParticipantsBuilder_.setMessage(index, builderForValue.build());
+        }
+        return this;
+      }
+      /**
+       * <code>repeated .Diadoc.Api.Proto.Documents.DocumentParticipantV2 TargetParticipants = 2;</code>
+       */
+      public Builder addTargetParticipants(Diadoc.Api.Proto.Documents.DocumentParticipantV2Protos.DocumentParticipantV2 value) {
+        if (targetParticipantsBuilder_ == null) {
+          if (value == null) {
+            throw new NullPointerException();
+          }
+          ensureTargetParticipantsIsMutable();
+          targetParticipants_.add(value);
+          onChanged();
+        } else {
+          targetParticipantsBuilder_.addMessage(value);
+        }
+        return this;
+      }
+      /**
+       * <code>repeated .Diadoc.Api.Proto.Documents.DocumentParticipantV2 TargetParticipants = 2;</code>
+       */
+      public Builder addTargetParticipants(
+          int index, Diadoc.Api.Proto.Documents.DocumentParticipantV2Protos.DocumentParticipantV2 value) {
+        if (targetParticipantsBuilder_ == null) {
+          if (value == null) {
+            throw new NullPointerException();
+          }
+          ensureTargetParticipantsIsMutable();
+          targetParticipants_.add(index, value);
+          onChanged();
+        } else {
+          targetParticipantsBuilder_.addMessage(index, value);
+        }
+        return this;
+      }
+      /**
+       * <code>repeated .Diadoc.Api.Proto.Documents.DocumentParticipantV2 TargetParticipants = 2;</code>
+       */
+      public Builder addTargetParticipants(
+          Diadoc.Api.Proto.Documents.DocumentParticipantV2Protos.DocumentParticipantV2.Builder builderForValue) {
+        if (targetParticipantsBuilder_ == null) {
+          ensureTargetParticipantsIsMutable();
+          targetParticipants_.add(builderForValue.build());
+          onChanged();
+        } else {
+          targetParticipantsBuilder_.addMessage(builderForValue.build());
+        }
+        return this;
+      }
+      /**
+       * <code>repeated .Diadoc.Api.Proto.Documents.DocumentParticipantV2 TargetParticipants = 2;</code>
+       */
+      public Builder addTargetParticipants(
+          int index, Diadoc.Api.Proto.Documents.DocumentParticipantV2Protos.DocumentParticipantV2.Builder builderForValue) {
+        if (targetParticipantsBuilder_ == null) {
+          ensureTargetParticipantsIsMutable();
+          targetParticipants_.add(index, builderForValue.build());
+          onChanged();
+        } else {
+          targetParticipantsBuilder_.addMessage(index, builderForValue.build());
+        }
+        return this;
+      }
+      /**
+       * <code>repeated .Diadoc.Api.Proto.Documents.DocumentParticipantV2 TargetParticipants = 2;</code>
+       */
+      public Builder addAllTargetParticipants(
+          java.lang.Iterable<? extends Diadoc.Api.Proto.Documents.DocumentParticipantV2Protos.DocumentParticipantV2> values) {
+        if (targetParticipantsBuilder_ == null) {
+          ensureTargetParticipantsIsMutable();
+          com.google.protobuf.AbstractMessageLite.Builder.addAll(
+              values, targetParticipants_);
+          onChanged();
+        } else {
+          targetParticipantsBuilder_.addAllMessages(values);
+        }
+        return this;
+      }
+      /**
+       * <code>repeated .Diadoc.Api.Proto.Documents.DocumentParticipantV2 TargetParticipants = 2;</code>
+       */
+      public Builder clearTargetParticipants() {
+        if (targetParticipantsBuilder_ == null) {
+          targetParticipants_ = java.util.Collections.emptyList();
+          bitField0_ = (bitField0_ & ~0x00000002);
+          onChanged();
+        } else {
+          targetParticipantsBuilder_.clear();
+        }
+        return this;
+      }
+      /**
+       * <code>repeated .Diadoc.Api.Proto.Documents.DocumentParticipantV2 TargetParticipants = 2;</code>
+       */
+      public Builder removeTargetParticipants(int index) {
+        if (targetParticipantsBuilder_ == null) {
+          ensureTargetParticipantsIsMutable();
+          targetParticipants_.remove(index);
+          onChanged();
+        } else {
+          targetParticipantsBuilder_.remove(index);
+        }
+        return this;
+      }
+      /**
+       * <code>repeated .Diadoc.Api.Proto.Documents.DocumentParticipantV2 TargetParticipants = 2;</code>
+       */
+      public Diadoc.Api.Proto.Documents.DocumentParticipantV2Protos.DocumentParticipantV2.Builder getTargetParticipantsBuilder(
+          int index) {
+        return getTargetParticipantsFieldBuilder().getBuilder(index);
+      }
+      /**
+       * <code>repeated .Diadoc.Api.Proto.Documents.DocumentParticipantV2 TargetParticipants = 2;</code>
+       */
+      public Diadoc.Api.Proto.Documents.DocumentParticipantV2Protos.DocumentParticipantV2OrBuilder getTargetParticipantsOrBuilder(
+          int index) {
+        if (targetParticipantsBuilder_ == null) {
+          return targetParticipants_.get(index);  } else {
+          return targetParticipantsBuilder_.getMessageOrBuilder(index);
+        }
+      }
+      /**
+       * <code>repeated .Diadoc.Api.Proto.Documents.DocumentParticipantV2 TargetParticipants = 2;</code>
+       */
+      public java.util.List<? extends Diadoc.Api.Proto.Documents.DocumentParticipantV2Protos.DocumentParticipantV2OrBuilder> 
+           getTargetParticipantsOrBuilderList() {
+        if (targetParticipantsBuilder_ != null) {
+          return targetParticipantsBuilder_.getMessageOrBuilderList();
+        } else {
+          return java.util.Collections.unmodifiableList(targetParticipants_);
+        }
+      }
+      /**
+       * <code>repeated .Diadoc.Api.Proto.Documents.DocumentParticipantV2 TargetParticipants = 2;</code>
+       */
+      public Diadoc.Api.Proto.Documents.DocumentParticipantV2Protos.DocumentParticipantV2.Builder addTargetParticipantsBuilder() {
+        return getTargetParticipantsFieldBuilder().addBuilder(
+            Diadoc.Api.Proto.Documents.DocumentParticipantV2Protos.DocumentParticipantV2.getDefaultInstance());
+      }
+      /**
+       * <code>repeated .Diadoc.Api.Proto.Documents.DocumentParticipantV2 TargetParticipants = 2;</code>
+       */
+      public Diadoc.Api.Proto.Documents.DocumentParticipantV2Protos.DocumentParticipantV2.Builder addTargetParticipantsBuilder(
+          int index) {
+        return getTargetParticipantsFieldBuilder().addBuilder(
+            index, Diadoc.Api.Proto.Documents.DocumentParticipantV2Protos.DocumentParticipantV2.getDefaultInstance());
+      }
+      /**
+       * <code>repeated .Diadoc.Api.Proto.Documents.DocumentParticipantV2 TargetParticipants = 2;</code>
+       */
+      public java.util.List<Diadoc.Api.Proto.Documents.DocumentParticipantV2Protos.DocumentParticipantV2.Builder> 
+           getTargetParticipantsBuilderList() {
+        return getTargetParticipantsFieldBuilder().getBuilderList();
+      }
+      private com.google.protobuf.RepeatedFieldBuilder<
+          Diadoc.Api.Proto.Documents.DocumentParticipantV2Protos.DocumentParticipantV2, Diadoc.Api.Proto.Documents.DocumentParticipantV2Protos.DocumentParticipantV2.Builder, Diadoc.Api.Proto.Documents.DocumentParticipantV2Protos.DocumentParticipantV2OrBuilder> 
+          getTargetParticipantsFieldBuilder() {
+        if (targetParticipantsBuilder_ == null) {
+          targetParticipantsBuilder_ = new com.google.protobuf.RepeatedFieldBuilder<
+              Diadoc.Api.Proto.Documents.DocumentParticipantV2Protos.DocumentParticipantV2, Diadoc.Api.Proto.Documents.DocumentParticipantV2Protos.DocumentParticipantV2.Builder, Diadoc.Api.Proto.Documents.DocumentParticipantV2Protos.DocumentParticipantV2OrBuilder>(
+                  targetParticipants_,
+                  ((bitField0_ & 0x00000002) != 0),
+                  getParentForChildren(),
+                  isClean());
+          targetParticipants_ = null;
+        }
+        return targetParticipantsBuilder_;
+      }
+
       // @@protoc_insertion_point(builder_scope:Diadoc.Api.Proto.Events.RevocationRequestInfo)
     }
 
@@ -589,21 +978,26 @@ public final class RevocationRequestInfoProtos {
   static {
     java.lang.String[] descriptorData = {
       "\n\"Events/RevocationRequestInfo.proto\022\027Di" +
-      "adoc.Api.Proto.Events\"/\n\025RevocationReque" +
-      "stInfo\022\026\n\016InitiatorBoxId\030\001 \002(\tB\035B\033Revoca" +
-      "tionRequestInfoProtos"
+      "adoc.Api.Proto.Events\032%Documents/Documen" +
+      "tParticipantV2.proto\"~\n\025RevocationReques" +
+      "tInfo\022\026\n\016InitiatorBoxId\030\001 \002(\t\022M\n\022TargetP" +
+      "articipants\030\002 \003(\01321.Diadoc.Api.Proto.Doc" +
+      "uments.DocumentParticipantV2B\035B\033Revocati" +
+      "onRequestInfoProtos"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor
       .internalBuildGeneratedFileFrom(descriptorData,
         new com.google.protobuf.Descriptors.FileDescriptor[] {
+          Diadoc.Api.Proto.Documents.DocumentParticipantV2Protos.getDescriptor(),
         });
     internal_static_Diadoc_Api_Proto_Events_RevocationRequestInfo_descriptor =
       getDescriptor().getMessageTypes().get(0);
     internal_static_Diadoc_Api_Proto_Events_RevocationRequestInfo_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessage.FieldAccessorTable(
         internal_static_Diadoc_Api_Proto_Events_RevocationRequestInfo_descriptor,
-        new java.lang.String[] { "InitiatorBoxId", });
+        new java.lang.String[] { "InitiatorBoxId", "TargetParticipants", });
     descriptor.resolveAllFeaturesImmutable();
+    Diadoc.Api.Proto.Documents.DocumentParticipantV2Protos.getDescriptor();
   }
 
   // @@protoc_insertion_point(outer_class_scope)

@@ -1,7 +1,10 @@
+import "Documents/DocumentParticipantV2.proto";
+
 package Diadoc.Api.Proto.Events;
 
 option java_outer_classname = "RevocationRequestInfoProtos";
 
 message RevocationRequestInfo {
     required string InitiatorBoxId = 1;
+    repeated Documents.DocumentParticipantV2 TargetParticipants = 2;
 }
