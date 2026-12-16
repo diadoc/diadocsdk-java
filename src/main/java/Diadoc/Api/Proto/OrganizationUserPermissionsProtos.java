@@ -374,6 +374,17 @@ public final class OrganizationUserPermissionsProtos {
      * @return The canAccessReports.
      */
     boolean getCanAccessReports();
+
+    /**
+     * <code>optional bool CanReadDocuments = 18;</code>
+     * @return Whether the canReadDocuments field is set.
+     */
+    boolean hasCanReadDocuments();
+    /**
+     * <code>optional bool CanReadDocuments = 18;</code>
+     * @return The canReadDocuments.
+     */
+    boolean getCanReadDocuments();
   }
   /**
    * Protobuf type {@code Diadoc.Api.Proto.OrganizationUserPermissions}
@@ -806,6 +817,25 @@ public final class OrganizationUserPermissionsProtos {
       return canAccessReports_;
     }
 
+    public static final int CANREADDOCUMENTS_FIELD_NUMBER = 18;
+    private boolean canReadDocuments_ = false;
+    /**
+     * <code>optional bool CanReadDocuments = 18;</code>
+     * @return Whether the canReadDocuments field is set.
+     */
+    @java.lang.Override
+    public boolean hasCanReadDocuments() {
+      return ((bitField0_ & 0x00008000) != 0);
+    }
+    /**
+     * <code>optional bool CanReadDocuments = 18;</code>
+     * @return The canReadDocuments.
+     */
+    @java.lang.Override
+    public boolean getCanReadDocuments() {
+      return canReadDocuments_;
+    }
+
     private byte memoizedIsInitialized = -1;
     @java.lang.Override
     public final boolean isInitialized() {
@@ -912,6 +942,9 @@ public final class OrganizationUserPermissionsProtos {
       if (((bitField0_ & 0x00004000) != 0)) {
         output.writeBool(17, canAccessReports_);
       }
+      if (((bitField0_ & 0x00008000) != 0)) {
+        output.writeBool(18, canReadDocuments_);
+      }
       getUnknownFields().writeTo(output);
     }
 
@@ -986,6 +1019,10 @@ public final class OrganizationUserPermissionsProtos {
       if (((bitField0_ & 0x00004000) != 0)) {
         size += com.google.protobuf.CodedOutputStream
           .computeBoolSize(17, canAccessReports_);
+      }
+      if (((bitField0_ & 0x00008000) != 0)) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeBoolSize(18, canReadDocuments_);
       }
       size += getUnknownFields().getSerializedSize();
       memoizedSize = size;
@@ -1078,6 +1115,11 @@ public final class OrganizationUserPermissionsProtos {
         if (getCanAccessReports()
             != other.getCanAccessReports()) return false;
       }
+      if (hasCanReadDocuments() != other.hasCanReadDocuments()) return false;
+      if (hasCanReadDocuments()) {
+        if (getCanReadDocuments()
+            != other.getCanReadDocuments()) return false;
+      }
       if (!getUnknownFields().equals(other.getUnknownFields())) return false;
       return true;
     }
@@ -1163,6 +1205,11 @@ public final class OrganizationUserPermissionsProtos {
         hash = (37 * hash) + CANACCESSREPORTS_FIELD_NUMBER;
         hash = (53 * hash) + com.google.protobuf.Internal.hashBoolean(
             getCanAccessReports());
+      }
+      if (hasCanReadDocuments()) {
+        hash = (37 * hash) + CANREADDOCUMENTS_FIELD_NUMBER;
+        hash = (53 * hash) + com.google.protobuf.Internal.hashBoolean(
+            getCanReadDocuments());
       }
       hash = (29 * hash) + getUnknownFields().hashCode();
       memoizedHashCode = hash;
@@ -1322,6 +1369,7 @@ public final class OrganizationUserPermissionsProtos {
         canUseGoskeyFL_ = false;
         canCreatePaymentOrders_ = false;
         canAccessReports_ = false;
+        canReadDocuments_ = false;
         return this;
       }
 
@@ -1422,6 +1470,10 @@ public final class OrganizationUserPermissionsProtos {
           result.canAccessReports_ = canAccessReports_;
           to_bitField0_ |= 0x00004000;
         }
+        if (((from_bitField0_ & 0x00010000) != 0)) {
+          result.canReadDocuments_ = canReadDocuments_;
+          to_bitField0_ |= 0x00008000;
+        }
         result.bitField0_ |= to_bitField0_;
       }
 
@@ -1495,6 +1547,9 @@ public final class OrganizationUserPermissionsProtos {
         }
         if (other.hasCanAccessReports()) {
           setCanAccessReports(other.getCanAccessReports());
+        }
+        if (other.hasCanReadDocuments()) {
+          setCanReadDocuments(other.getCanReadDocuments());
         }
         this.mergeUnknownFields(other.getUnknownFields());
         onChanged();
@@ -1645,6 +1700,11 @@ public final class OrganizationUserPermissionsProtos {
                 bitField0_ |= 0x00008000;
                 break;
               } // case 136
+              case 144: {
+                canReadDocuments_ = input.readBool();
+                bitField0_ |= 0x00010000;
+                break;
+              } // case 144
               default: {
                 if (!super.parseUnknownField(input, extensionRegistry, tag)) {
                   done = true; // was an endgroup tag
@@ -2535,6 +2595,46 @@ public final class OrganizationUserPermissionsProtos {
         return this;
       }
 
+      private boolean canReadDocuments_ ;
+      /**
+       * <code>optional bool CanReadDocuments = 18;</code>
+       * @return Whether the canReadDocuments field is set.
+       */
+      @java.lang.Override
+      public boolean hasCanReadDocuments() {
+        return ((bitField0_ & 0x00010000) != 0);
+      }
+      /**
+       * <code>optional bool CanReadDocuments = 18;</code>
+       * @return The canReadDocuments.
+       */
+      @java.lang.Override
+      public boolean getCanReadDocuments() {
+        return canReadDocuments_;
+      }
+      /**
+       * <code>optional bool CanReadDocuments = 18;</code>
+       * @param value The canReadDocuments to set.
+       * @return This builder for chaining.
+       */
+      public Builder setCanReadDocuments(boolean value) {
+
+        canReadDocuments_ = value;
+        bitField0_ |= 0x00010000;
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>optional bool CanReadDocuments = 18;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearCanReadDocuments() {
+        bitField0_ = (bitField0_ & ~0x00010000);
+        canReadDocuments_ = false;
+        onChanged();
+        return this;
+      }
+
       // @@protoc_insertion_point(builder_scope:Diadoc.Api.Proto.OrganizationUserPermissions)
     }
 
@@ -3255,7 +3355,7 @@ public final class OrganizationUserPermissionsProtos {
   static {
     java.lang.String[] descriptorData = {
       "\n!OrganizationUserPermissions.proto\022\020Dia" +
-      "doc.Api.Proto\"\326\004\n\033OrganizationUserPermis" +
+      "doc.Api.Proto\"\360\004\n\033OrganizationUserPermis" +
       "sions\022\030\n\020UserDepartmentId\030\001 \002(\t\022\027\n\017IsAdm" +
       "inistrator\030\002 \002(\010\022^\n\023DocumentAccessLevel\030" +
       "\003 \001(\0162%.Diadoc.Api.Proto.DocumentAccessL" +
@@ -3270,13 +3370,14 @@ public final class OrganizationUserPermissionsProtos {
       "eDocuments\030\r \002(\010\022\"\n\032CanAttachUniversalMe" +
       "ssages\030\016 \002(\010\022\026\n\016CanUseGoskeyFL\030\017 \001(\010\022\036\n\026" +
       "CanCreatePaymentOrders\030\020 \001(\010\022\030\n\020CanAcces" +
-      "sReports\030\021 \001(\010\"=\n\027AuthorizationPermissio" +
-      "n\022\021\n\tIsBlocked\030\001 \002(\010\022\017\n\007Comment\030\002 \001(\t*\236\001" +
-      "\n\023DocumentAccessLevel\022\'\n\032UnknownDocument" +
-      "AccessLevel\020\377\377\377\377\377\377\377\377\377\001\022\022\n\016DepartmentOnly" +
-      "\020\000\022\037\n\033DepartmentAndSubdepartments\020\001\022\020\n\014A" +
-      "llDocuments\020\002\022\027\n\023SelectedDepartments\020\003B#" +
-      "B!OrganizationUserPermissionsProtos"
+      "sReports\030\021 \001(\010\022\030\n\020CanReadDocuments\030\022 \001(\010" +
+      "\"=\n\027AuthorizationPermission\022\021\n\tIsBlocked" +
+      "\030\001 \002(\010\022\017\n\007Comment\030\002 \001(\t*\236\001\n\023DocumentAcce" +
+      "ssLevel\022\'\n\032UnknownDocumentAccessLevel\020\377\377" +
+      "\377\377\377\377\377\377\377\001\022\022\n\016DepartmentOnly\020\000\022\037\n\033Departme" +
+      "ntAndSubdepartments\020\001\022\020\n\014AllDocuments\020\002\022" +
+      "\027\n\023SelectedDepartments\020\003B#B!Organization" +
+      "UserPermissionsProtos"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor
       .internalBuildGeneratedFileFrom(descriptorData,
@@ -3287,7 +3388,7 @@ public final class OrganizationUserPermissionsProtos {
     internal_static_Diadoc_Api_Proto_OrganizationUserPermissions_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessage.FieldAccessorTable(
         internal_static_Diadoc_Api_Proto_OrganizationUserPermissions_descriptor,
-        new java.lang.String[] { "UserDepartmentId", "IsAdministrator", "DocumentAccessLevel", "CanSignDocuments", "CanManageCounteragents", "CanAddResolutions", "CanRequestResolutions", "SelectedDepartmentIds", "JobTitle", "CanCreateDocuments", "AuthorizationPermission", "CanDeleteRestoreDocuments", "CanAttachUniversalMessages", "CanUseGoskeyFL", "CanCreatePaymentOrders", "CanAccessReports", });
+        new java.lang.String[] { "UserDepartmentId", "IsAdministrator", "DocumentAccessLevel", "CanSignDocuments", "CanManageCounteragents", "CanAddResolutions", "CanRequestResolutions", "SelectedDepartmentIds", "JobTitle", "CanCreateDocuments", "AuthorizationPermission", "CanDeleteRestoreDocuments", "CanAttachUniversalMessages", "CanUseGoskeyFL", "CanCreatePaymentOrders", "CanAccessReports", "CanReadDocuments", });
     internal_static_Diadoc_Api_Proto_AuthorizationPermission_descriptor =
       getDescriptor().getMessageTypes().get(1);
     internal_static_Diadoc_Api_Proto_AuthorizationPermission_fieldAccessorTable = new
