@@ -31,6 +31,7 @@ message DssGosKeyData
 {
 	optional string Snils = 1;
 	optional string Oid = 2;
+	optional string GoskeyCertificateThumbprint = 3;
 }
 
 message DssSignFile
