@@ -20,6 +20,8 @@ import java.nio.charset.StandardCharsets;
 import static Diadoc.Api.Proto.CustomPrintFormDetectionProtos.*;
 import static Diadoc.Api.Proto.Documents.DocumentProtocolProtos.*;
 import static Diadoc.Api.Proto.Documents.DocumentZipProtos.*;
+import static Diadoc.Api.Proto.Print.PrintFormsProtos.*;
+import static Diadoc.Api.Proto.AsyncMethodResultProtos.*;
 
 public class PrintFormClient {
     private DiadocHttpClient diadocHttpClient;
@@ -56,6 +58,32 @@ public class PrintFormClient {
             return new PrintFormResult(0, new PrintFormContent(response.getContentType(), response.getFileName(), response.getContent()), response.getTraceId());
 
         } catch (URISyntaxException | ParseException | IOException e) {
+            throw new DiadocSdkException(e);
+        }
+    }
+
+    public AsyncMethodResult generatePrintFormPng(String boxId, String messageId, String documentId) throws DiadocSdkException {
+        if (Tools.isNullOrEmpty(boxId)) {
+            throw new IllegalArgumentException("boxId");
+        }
+        if (Tools.isNullOrEmpty(messageId)) {
+            throw new IllegalArgumentException("messageId");
+        }
+        if (Tools.isNullOrEmpty(documentId)) {
+            throw new IllegalArgumentException("documentId");
+        }
+
+        try {
+            var request = RequestBuilder.post(new URIBuilder(diadocHttpClient.getBaseUrl())
+                    .setPath("/GeneratePrintFormPng")
+                    .addParameter("boxId", boxId)
+                    .addParameter("messageId", messageId)
+                    .addParameter("documentId", documentId)
+                    .build());
+
+            return AsyncMethodResult.parseFrom(diadocHttpClient.performRequest(request));
+
+        } catch (URISyntaxException | IOException e) {
             throw new DiadocSdkException(e);
         }
     }
@@ -170,6 +198,24 @@ public class PrintFormClient {
         return new String(response, StandardCharsets.UTF_8);
     }
 
+    public AsyncMethodResult generatePrintFormPngFromAttachment(String fromBoxId, String documentType, byte[] bytes) throws DiadocSdkException {
+        validateInput(documentType, bytes);
+
+        try {
+            var uri = new URIBuilder(diadocHttpClient.getBaseUrl())
+                    .setPath("/GeneratePrintFormPngFromAttachment")
+                    .addParameter("documentType", documentType);
+            Tools.addParameterIfNotNull(uri, "boxId", fromBoxId);
+
+            var request = RequestBuilder.post(uri.build()).setEntity(new ByteArrayEntity(bytes));
+
+            return AsyncMethodResult.parseFrom(diadocHttpClient.performRequest(request));
+
+        } catch (URISyntaxException | IOException e) {
+            throw new DiadocSdkException(e);
+        }
+    }
+
     private void validateInput(String documentType, byte[] bytes) {
         if (Tools.isNullOrEmpty(documentType)) {
             throw new IllegalArgumentException("documentType");
@@ -207,6 +253,30 @@ public class PrintFormClient {
                     .build());
             var response = diadocHttpClient.getResponse(request);
             return getPrintFormFromResponse(response);
+
+        } catch (URISyntaxException | IOException e) {
+            throw new DiadocSdkException(e);
+        }
+
+    }
+
+    public GeneratedPrintFormResult getGeneratedPrintFormResult(String boxId, String taskId) throws DiadocSdkException {
+        if (boxId == null) {
+            throw new IllegalArgumentException("boxId");
+        }
+
+        if (taskId == null) {
+            throw new IllegalArgumentException("taskId");
+        }
+
+        try {
+            var request = RequestBuilder.get(new URIBuilder(diadocHttpClient.getBaseUrl())
+                    .setPath("/GetGeneratedPrintFormResult")
+                    .addParameter("boxId", boxId)
+                    .addParameter("taskId", taskId)
+                    .build());
+
+            return GeneratedPrintFormResult.parseFrom(diadocHttpClient.performRequest(request));
 
         } catch (URISyntaxException | IOException e) {
             throw new DiadocSdkException(e);
