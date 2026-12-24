@@ -1,6 +1,7 @@
 package Diadoc.Api.auth;
 
 import Diadoc.Api.CertificateHelper;
+import Diadoc.Api.DiadocApi;
 import Diadoc.Api.Proto.LoginPasswordProtos;
 import Diadoc.Api.crypt.TokenDecryptManager;
 import Diadoc.Api.crypt.exceptions.CertificateNotFoundException;
@@ -30,6 +31,11 @@ public class AuthenticateClient {
         this.diadocHttpClient = diadocHttpClient;
     }
 
+    /**
+     * @deprecated Use {@link DiadocApi#createWithOidcRefreshToken(String, String, String, String)} instead.
+     * See https://developer.kontur.ru/doc/diadoc-api/howtostart/authMigration.
+     */
+    @Deprecated
     public void authenticate(String sid) throws DiadocSdkException {
         try {
             authManager.clearCredentials();
@@ -48,6 +54,11 @@ public class AuthenticateClient {
         }
     }
 
+    /**
+     * @deprecated Use {@link DiadocApi#createWithOidcRefreshToken(String, String, String, String)} instead.
+     * See https://developer.kontur.ru/doc/diadoc-api/howtostart/authMigration.
+     */
+    @Deprecated
     public void authenticate(String login, String password) throws DiadocSdkException {
         try {
             authManager.clearCredentials();
@@ -74,8 +85,8 @@ public class AuthenticateClient {
     }
 
     /**
-     * @deprecated Method is deprecated
-     * Use {@link #authenticateWithoutAutoConfirm(X509Certificate)} and {@link #confirmAuthenticationByCertificate(X509Certificate, String)} or {@link #authenticate(X509Certificate)} instead
+     * @deprecated Use {@link DiadocApi#createWithOidcRefreshToken(String, String, String, String)} instead.
+     * See https://developer.kontur.ru/doc/diadoc-api/howtostart/authMigration.
      */
     @Deprecated
     public void authenticate(X509Certificate currentCert, boolean autoConfirm) throws DiadocSdkException {
@@ -101,6 +112,11 @@ public class AuthenticateClient {
         }
     }
 
+    /**
+     * @deprecated Use {@link DiadocApi#createWithOidcRefreshToken(String, String, String, String)} instead.
+     * See https://developer.kontur.ru/doc/diadoc-api/howtostart/authMigration.
+     */
+    @Deprecated
     public String authenticateWithoutAutoConfirm(X509Certificate currentCert) throws DiadocSdkException {
         try {
             authManager.clearCredentials();
@@ -119,6 +135,11 @@ public class AuthenticateClient {
         }
     }
 
+    /**
+     * @deprecated Use {@link DiadocApi#createWithOidcRefreshToken(String, String, String, String)} instead.
+     * See https://developer.kontur.ru/doc/diadoc-api/howtostart/authMigration.
+     */
+    @Deprecated
     public String authenticateWithoutAutoConfirm(String thumbprint) throws DiadocSdkException {
         try {
             var userCertificate = CertificateHelper.getCertificateByThumbprint(thumbprint);
@@ -128,10 +149,20 @@ public class AuthenticateClient {
         }
     }
 
+    /**
+     * @deprecated Use {@link DiadocApi#createWithOidcRefreshToken(String, String, String, String)} instead.
+     * See https://developer.kontur.ru/doc/diadoc-api/howtostart/authMigration.
+     */
+    @Deprecated
     public void authenticate(X509Certificate currentCert) throws DiadocSdkException {
         authenticate(currentCert, true);
     }
 
+    /**
+     * @deprecated Use {@link DiadocApi#createWithOidcRefreshToken(String, String, String, String)} instead.
+     * See https://developer.kontur.ru/doc/diadoc-api/howtostart/authMigration.
+     */
+    @Deprecated
     public void authenticateByThumbprint(String thumbprint) throws DiadocSdkException {
         try {
             var userCertificate = CertificateHelper.getCertificateByThumbprint(thumbprint);
@@ -141,6 +172,11 @@ public class AuthenticateClient {
         }
     }
 
+    /**
+     * @deprecated Use {@link DiadocApi#createWithOidcRefreshToken(String, String, String, String)} instead.
+     * See https://developer.kontur.ru/doc/diadoc-api/howtostart/authMigration.
+     */
+    @Deprecated
     public void confirmAuthenticationByCertificate(X509Certificate currentCert, String token) throws DiadocSdkException {
         try {
             var request = RequestBuilder.post(
@@ -158,6 +194,11 @@ public class AuthenticateClient {
         }
     }
 
+    /**
+     * @deprecated Use {@link DiadocApi#createWithOidcRefreshToken(String, String, String, String)} instead.
+     * See https://developer.kontur.ru/doc/diadoc-api/howtostart/authMigration.
+     */
+    @Deprecated
     public void confirmAuthenticationByCertificateThumbprint(String thumbprint, String token) throws DiadocSdkException {
         try {
             var uri = new URIBuilder(diadocHttpClient.getBaseUrl())
