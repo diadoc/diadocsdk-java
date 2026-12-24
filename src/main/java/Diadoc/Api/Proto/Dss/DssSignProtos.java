@@ -3289,6 +3289,23 @@ public final class DssSignProtos {
      */
     com.google.protobuf.ByteString
         getOidBytes();
+
+    /**
+     * <code>optional string GoskeyCertificateThumbprint = 3;</code>
+     * @return Whether the goskeyCertificateThumbprint field is set.
+     */
+    boolean hasGoskeyCertificateThumbprint();
+    /**
+     * <code>optional string GoskeyCertificateThumbprint = 3;</code>
+     * @return The goskeyCertificateThumbprint.
+     */
+    java.lang.String getGoskeyCertificateThumbprint();
+    /**
+     * <code>optional string GoskeyCertificateThumbprint = 3;</code>
+     * @return The bytes for goskeyCertificateThumbprint.
+     */
+    com.google.protobuf.ByteString
+        getGoskeyCertificateThumbprintBytes();
   }
   /**
    * Protobuf type {@code Diadoc.Api.Proto.Dss.DssGosKeyData}
@@ -3314,6 +3331,7 @@ public final class DssSignProtos {
     private DssGosKeyData() {
       snils_ = "";
       oid_ = "";
+      goskeyCertificateThumbprint_ = "";
     }
 
     public static final com.google.protobuf.Descriptors.Descriptor
@@ -3428,6 +3446,55 @@ public final class DssSignProtos {
       }
     }
 
+    public static final int GOSKEYCERTIFICATETHUMBPRINT_FIELD_NUMBER = 3;
+    @SuppressWarnings("serial")
+    private volatile java.lang.Object goskeyCertificateThumbprint_ = "";
+    /**
+     * <code>optional string GoskeyCertificateThumbprint = 3;</code>
+     * @return Whether the goskeyCertificateThumbprint field is set.
+     */
+    @java.lang.Override
+    public boolean hasGoskeyCertificateThumbprint() {
+      return ((bitField0_ & 0x00000004) != 0);
+    }
+    /**
+     * <code>optional string GoskeyCertificateThumbprint = 3;</code>
+     * @return The goskeyCertificateThumbprint.
+     */
+    @java.lang.Override
+    public java.lang.String getGoskeyCertificateThumbprint() {
+      java.lang.Object ref = goskeyCertificateThumbprint_;
+      if (ref instanceof java.lang.String) {
+        return (java.lang.String) ref;
+      } else {
+        com.google.protobuf.ByteString bs = 
+            (com.google.protobuf.ByteString) ref;
+        java.lang.String s = bs.toStringUtf8();
+        if (bs.isValidUtf8()) {
+          goskeyCertificateThumbprint_ = s;
+        }
+        return s;
+      }
+    }
+    /**
+     * <code>optional string GoskeyCertificateThumbprint = 3;</code>
+     * @return The bytes for goskeyCertificateThumbprint.
+     */
+    @java.lang.Override
+    public com.google.protobuf.ByteString
+        getGoskeyCertificateThumbprintBytes() {
+      java.lang.Object ref = goskeyCertificateThumbprint_;
+      if (ref instanceof java.lang.String) {
+        com.google.protobuf.ByteString b = 
+            com.google.protobuf.ByteString.copyFromUtf8(
+                (java.lang.String) ref);
+        goskeyCertificateThumbprint_ = b;
+        return b;
+      } else {
+        return (com.google.protobuf.ByteString) ref;
+      }
+    }
+
     private byte memoizedIsInitialized = -1;
     @java.lang.Override
     public final boolean isInitialized() {
@@ -3448,6 +3515,9 @@ public final class DssSignProtos {
       if (((bitField0_ & 0x00000002) != 0)) {
         com.google.protobuf.GeneratedMessage.writeString(output, 2, oid_);
       }
+      if (((bitField0_ & 0x00000004) != 0)) {
+        com.google.protobuf.GeneratedMessage.writeString(output, 3, goskeyCertificateThumbprint_);
+      }
       getUnknownFields().writeTo(output);
     }
 
@@ -3462,6 +3532,9 @@ public final class DssSignProtos {
       }
       if (((bitField0_ & 0x00000002) != 0)) {
         size += com.google.protobuf.GeneratedMessage.computeStringSize(2, oid_);
+      }
+      if (((bitField0_ & 0x00000004) != 0)) {
+        size += com.google.protobuf.GeneratedMessage.computeStringSize(3, goskeyCertificateThumbprint_);
       }
       size += getUnknownFields().getSerializedSize();
       memoizedSize = size;
@@ -3488,6 +3561,11 @@ public final class DssSignProtos {
         if (!getOid()
             .equals(other.getOid())) return false;
       }
+      if (hasGoskeyCertificateThumbprint() != other.hasGoskeyCertificateThumbprint()) return false;
+      if (hasGoskeyCertificateThumbprint()) {
+        if (!getGoskeyCertificateThumbprint()
+            .equals(other.getGoskeyCertificateThumbprint())) return false;
+      }
       if (!getUnknownFields().equals(other.getUnknownFields())) return false;
       return true;
     }
@@ -3506,6 +3584,10 @@ public final class DssSignProtos {
       if (hasOid()) {
         hash = (37 * hash) + OID_FIELD_NUMBER;
         hash = (53 * hash) + getOid().hashCode();
+      }
+      if (hasGoskeyCertificateThumbprint()) {
+        hash = (37 * hash) + GOSKEYCERTIFICATETHUMBPRINT_FIELD_NUMBER;
+        hash = (53 * hash) + getGoskeyCertificateThumbprint().hashCode();
       }
       hash = (29 * hash) + getUnknownFields().hashCode();
       memoizedHashCode = hash;
@@ -3640,6 +3722,7 @@ public final class DssSignProtos {
         bitField0_ = 0;
         snils_ = "";
         oid_ = "";
+        goskeyCertificateThumbprint_ = "";
         return this;
       }
 
@@ -3682,6 +3765,10 @@ public final class DssSignProtos {
           result.oid_ = oid_;
           to_bitField0_ |= 0x00000002;
         }
+        if (((from_bitField0_ & 0x00000004) != 0)) {
+          result.goskeyCertificateThumbprint_ = goskeyCertificateThumbprint_;
+          to_bitField0_ |= 0x00000004;
+        }
         result.bitField0_ |= to_bitField0_;
       }
 
@@ -3705,6 +3792,11 @@ public final class DssSignProtos {
         if (other.hasOid()) {
           oid_ = other.oid_;
           bitField0_ |= 0x00000002;
+          onChanged();
+        }
+        if (other.hasGoskeyCertificateThumbprint()) {
+          goskeyCertificateThumbprint_ = other.goskeyCertificateThumbprint_;
+          bitField0_ |= 0x00000004;
           onChanged();
         }
         this.mergeUnknownFields(other.getUnknownFields());
@@ -3743,6 +3835,11 @@ public final class DssSignProtos {
                 bitField0_ |= 0x00000002;
                 break;
               } // case 18
+              case 26: {
+                goskeyCertificateThumbprint_ = input.readBytes();
+                bitField0_ |= 0x00000004;
+                break;
+              } // case 26
               default: {
                 if (!super.parseUnknownField(input, extensionRegistry, tag)) {
                   done = true; // was an endgroup tag
@@ -3916,6 +4013,86 @@ public final class DssSignProtos {
         if (value == null) { throw new NullPointerException(); }
         oid_ = value;
         bitField0_ |= 0x00000002;
+        onChanged();
+        return this;
+      }
+
+      private java.lang.Object goskeyCertificateThumbprint_ = "";
+      /**
+       * <code>optional string GoskeyCertificateThumbprint = 3;</code>
+       * @return Whether the goskeyCertificateThumbprint field is set.
+       */
+      public boolean hasGoskeyCertificateThumbprint() {
+        return ((bitField0_ & 0x00000004) != 0);
+      }
+      /**
+       * <code>optional string GoskeyCertificateThumbprint = 3;</code>
+       * @return The goskeyCertificateThumbprint.
+       */
+      public java.lang.String getGoskeyCertificateThumbprint() {
+        java.lang.Object ref = goskeyCertificateThumbprint_;
+        if (!(ref instanceof java.lang.String)) {
+          com.google.protobuf.ByteString bs =
+              (com.google.protobuf.ByteString) ref;
+          java.lang.String s = bs.toStringUtf8();
+          if (bs.isValidUtf8()) {
+            goskeyCertificateThumbprint_ = s;
+          }
+          return s;
+        } else {
+          return (java.lang.String) ref;
+        }
+      }
+      /**
+       * <code>optional string GoskeyCertificateThumbprint = 3;</code>
+       * @return The bytes for goskeyCertificateThumbprint.
+       */
+      public com.google.protobuf.ByteString
+          getGoskeyCertificateThumbprintBytes() {
+        java.lang.Object ref = goskeyCertificateThumbprint_;
+        if (ref instanceof String) {
+          com.google.protobuf.ByteString b = 
+              com.google.protobuf.ByteString.copyFromUtf8(
+                  (java.lang.String) ref);
+          goskeyCertificateThumbprint_ = b;
+          return b;
+        } else {
+          return (com.google.protobuf.ByteString) ref;
+        }
+      }
+      /**
+       * <code>optional string GoskeyCertificateThumbprint = 3;</code>
+       * @param value The goskeyCertificateThumbprint to set.
+       * @return This builder for chaining.
+       */
+      public Builder setGoskeyCertificateThumbprint(
+          java.lang.String value) {
+        if (value == null) { throw new NullPointerException(); }
+        goskeyCertificateThumbprint_ = value;
+        bitField0_ |= 0x00000004;
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>optional string GoskeyCertificateThumbprint = 3;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearGoskeyCertificateThumbprint() {
+        goskeyCertificateThumbprint_ = getDefaultInstance().getGoskeyCertificateThumbprint();
+        bitField0_ = (bitField0_ & ~0x00000004);
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>optional string GoskeyCertificateThumbprint = 3;</code>
+       * @param value The bytes for goskeyCertificateThumbprint to set.
+       * @return This builder for chaining.
+       */
+      public Builder setGoskeyCertificateThumbprintBytes(
+          com.google.protobuf.ByteString value) {
+        if (value == null) { throw new NullPointerException(); }
+        goskeyCertificateThumbprint_ = value;
+        bitField0_ |= 0x00000004;
         onChanged();
         return this;
       }
@@ -6599,35 +6776,36 @@ public final class DssSignProtos {
       "ta\030\003 \001(\0132(.Diadoc.Api.Proto.Dss.DssCerti" +
       "ficateData\0227\n\nGosKeyData\030\004 \001(\0132#.Diadoc." +
       "Api.Proto.Dss.DssGosKeyData\"(\n\022DssCertif" +
-      "icateData\022\022\n\nThumbprint\030\001 \002(\t\"+\n\rDssGosK" +
-      "eyData\022\r\n\005Snils\030\001 \001(\t\022\013\n\003Oid\030\002 \001(\t\"N\n\013Ds" +
-      "sSignFile\022-\n\007Content\030\001 \002(\0132\034.Diadoc.Api." +
-      "Proto.Content_v3\022\020\n\010FileName\030\002 \001(\t\"\322\002\n\rD" +
-      "ssSignResult\022J\n\017OperationStatus\030\001 \001(\0162(." +
-      "Diadoc.Api.Proto.Dss.DssOperationStatus:" +
-      "\007Unknown\022F\n\022FileSigningResults\030\002 \003(\0132*.D" +
-      "iadoc.Api.Proto.Dss.DssFileSigningResult" +
-      "\022M\n\013ConfirmType\030\003 \001(\0162$.Diadoc.Api.Proto" +
-      ".Dss.DssConfirmType:\022ConfirmTypeUnknown\022" +
-      "D\n\010Operator\030\004 \001(\0162!.Diadoc.Api.Proto.Dss" +
-      ".DssOperator:\017OperatorUnknown\022\030\n\020PhoneLa" +
-      "stNumbers\030\005 \001(\t\"\206\001\n\024DssFileSigningResult" +
-      "\022[\n\021FileSigningStatus\030\001 \001(\0162*.Diadoc.Api" +
-      ".Proto.Dss.DssFileSigningStatus:\024Unknown" +
-      "SigningStatus\022\021\n\tSignature\030\002 \001(\014*8\n\021DssS" +
-      "ignDataSource\022\023\n\017CertificateSign\020\000\022\016\n\nGo" +
-      "sKeySign\020\001*v\n\016DssConfirmType\022\037\n\022ConfirmT" +
-      "ypeUnknown\020\377\377\377\377\377\377\377\377\377\001\022\010\n\004None\020\000\022\007\n\003Sms\020\001" +
-      "\022\t\n\005MyDss\020\002\022\n\n\006Applet\020\003\022\r\n\tMobileSdk\020\004\022\n" +
-      "\n\006GosKey\020\005*;\n\013DssOperator\022\023\n\017OperatorUnk" +
-      "nown\020\000\022\013\n\007Megafon\020\001\022\n\n\006Kontur\020\002*X\n\024DssFi" +
-      "leSigningStatus\022\030\n\024UnknownSigningStatus\020" +
-      "\000\022\024\n\020SigningCompleted\020\001\022\020\n\014SigningError\020" +
-      "\002*\253\001\n\022DssOperationStatus\022\013\n\007Unknown\020\000\022\016\n" +
-      "\nInProgress\020\001\022\r\n\tCompleted\020\002\022\022\n\016Canceled" +
-      "ByUser\020\003\022\013\n\007Timeout\020\004\022\013\n\007Crashed\020\005\022\037\n\033Us" +
-      "erHasUnconfirmedOperation\020\006\022\032\n\026Operation" +
-      "RetryRequired\020\007B\017B\rDssSignProtos"
+      "icateData\022\022\n\nThumbprint\030\001 \002(\t\"P\n\rDssGosK" +
+      "eyData\022\r\n\005Snils\030\001 \001(\t\022\013\n\003Oid\030\002 \001(\t\022#\n\033Go" +
+      "skeyCertificateThumbprint\030\003 \001(\t\"N\n\013DssSi" +
+      "gnFile\022-\n\007Content\030\001 \002(\0132\034.Diadoc.Api.Pro" +
+      "to.Content_v3\022\020\n\010FileName\030\002 \001(\t\"\322\002\n\rDssS" +
+      "ignResult\022J\n\017OperationStatus\030\001 \001(\0162(.Dia" +
+      "doc.Api.Proto.Dss.DssOperationStatus:\007Un" +
+      "known\022F\n\022FileSigningResults\030\002 \003(\0132*.Diad" +
+      "oc.Api.Proto.Dss.DssFileSigningResult\022M\n" +
+      "\013ConfirmType\030\003 \001(\0162$.Diadoc.Api.Proto.Ds" +
+      "s.DssConfirmType:\022ConfirmTypeUnknown\022D\n\010" +
+      "Operator\030\004 \001(\0162!.Diadoc.Api.Proto.Dss.Ds" +
+      "sOperator:\017OperatorUnknown\022\030\n\020PhoneLastN" +
+      "umbers\030\005 \001(\t\"\206\001\n\024DssFileSigningResult\022[\n" +
+      "\021FileSigningStatus\030\001 \001(\0162*.Diadoc.Api.Pr" +
+      "oto.Dss.DssFileSigningStatus:\024UnknownSig" +
+      "ningStatus\022\021\n\tSignature\030\002 \001(\014*8\n\021DssSign" +
+      "DataSource\022\023\n\017CertificateSign\020\000\022\016\n\nGosKe" +
+      "ySign\020\001*v\n\016DssConfirmType\022\037\n\022ConfirmType" +
+      "Unknown\020\377\377\377\377\377\377\377\377\377\001\022\010\n\004None\020\000\022\007\n\003Sms\020\001\022\t\n" +
+      "\005MyDss\020\002\022\n\n\006Applet\020\003\022\r\n\tMobileSdk\020\004\022\n\n\006G" +
+      "osKey\020\005*;\n\013DssOperator\022\023\n\017OperatorUnknow" +
+      "n\020\000\022\013\n\007Megafon\020\001\022\n\n\006Kontur\020\002*X\n\024DssFileS" +
+      "igningStatus\022\030\n\024UnknownSigningStatus\020\000\022\024" +
+      "\n\020SigningCompleted\020\001\022\020\n\014SigningError\020\002*\253" +
+      "\001\n\022DssOperationStatus\022\013\n\007Unknown\020\000\022\016\n\nIn" +
+      "Progress\020\001\022\r\n\tCompleted\020\002\022\022\n\016CanceledByU" +
+      "ser\020\003\022\013\n\007Timeout\020\004\022\013\n\007Crashed\020\005\022\037\n\033UserH" +
+      "asUnconfirmedOperation\020\006\022\032\n\026OperationRet" +
+      "ryRequired\020\007B\017B\rDssSignProtos"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor
       .internalBuildGeneratedFileFrom(descriptorData,
@@ -6657,7 +6835,7 @@ public final class DssSignProtos {
     internal_static_Diadoc_Api_Proto_Dss_DssGosKeyData_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessage.FieldAccessorTable(
         internal_static_Diadoc_Api_Proto_Dss_DssGosKeyData_descriptor,
-        new java.lang.String[] { "Snils", "Oid", });
+        new java.lang.String[] { "Snils", "Oid", "GoskeyCertificateThumbprint", });
     internal_static_Diadoc_Api_Proto_Dss_DssSignFile_descriptor =
       getDescriptor().getMessageTypes().get(4);
     internal_static_Diadoc_Api_Proto_Dss_DssSignFile_fieldAccessorTable = new
