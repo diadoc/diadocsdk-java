@@ -125,11 +125,6 @@ public class SignClient {
         }
     }
 
-    /**
-     * @deprecated Method is currently unavailable.
-     * Use {@link #dssSign(String, DssSignRequest, String)}
-     */
-    @Deprecated
     public AsyncMethodResult dssSignV2(String boxId, DssSignRequestV2 request) throws DiadocSdkException {
         if (boxId == null) {
             throw new IllegalArgumentException("boxId");
